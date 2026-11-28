@@ -17527,7 +17527,14 @@
     "reg:YWA34D": "vehicle:00004515",
     "source:bilweb:485717": "vehicle:00004515",
     "url:https://bilweb.se/sodermanlands-lan/bmw-530-e-xdrive-touring-steptronic-2024-kombi-485717": "vehicle:00004515",
-    "fp:7d9ac275421e59c3": "vehicle:00004515"
+    "fp:7d9ac275421e59c3": "vehicle:00004515",
+    "fp:fef9ef864790a830": "vehicle:00004482",
+    "fp:ee7dbfc7155c4dba": "vehicle:00004202",
+    "reg:JBN12Y": "vehicle:00004516",
+    "source:bilweb:485770": "vehicle:00004516",
+    "url:https://bilweb.se/stockholms-lan/volvo-v90-t6-plus-dark-nordic-360kam-h-k-lader-rattvarme-2026-kombi-485770": "vehicle:00004516",
+    "fp:8d7ed59f3a08b7ee": "vehicle:00004516",
+    "fp:bd76a876c8d04dfa": "vehicle:00001944"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -98847,6 +98854,24 @@
         "vin": null
       },
       "last_seen": "485717",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004516": {
+      "created": true,
+      "metadata": {
+        "modell": "v90",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": "JBN12Y",
+        "vin": null
+      },
+      "last_seen": "485770",
       "identifier_strength": "regnr",
       "resolution": {
         "matchningstyp": "regnr",
