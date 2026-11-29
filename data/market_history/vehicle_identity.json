@@ -17534,7 +17534,10 @@
     "source:bilweb:485770": "vehicle:00004516",
     "url:https://bilweb.se/stockholms-lan/volvo-v90-t6-plus-dark-nordic-360kam-h-k-lader-rattvarme-2026-kombi-485770": "vehicle:00004516",
     "fp:8d7ed59f3a08b7ee": "vehicle:00004516",
-    "fp:bd76a876c8d04dfa": "vehicle:00001944"
+    "fp:bd76a876c8d04dfa": "vehicle:00001944",
+    "source:bilweb:485952": "vehicle:00001233",
+    "url:https://bilweb.se/kronobergs-lan/volvo-v90-recharge-t6-awd-plus-dark-dragkrok-2024-kombi-485952": "vehicle:00001233",
+    "fp:c675f07c83ed6c0b": "vehicle:00001233"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -39750,7 +39753,7 @@
         "regnr": "WAT29M",
         "vin": null
       },
-      "last_seen": "384203",
+      "last_seen": "485952",
       "identifier_strength": "regnr",
       "resolution": {
         "matchningstyp": "regnr",
