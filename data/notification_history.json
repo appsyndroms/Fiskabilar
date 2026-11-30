@@ -2073,7 +2073,7 @@
     "price": 429900
   },
   "https://bilweb.se/stockholms-lan/volvo-v60-t6-plug-in-hybrid-awd-core-google-drag-momsbil-2025-kombi-473982": {
-    "price": 349900
+    "price": 329900
   },
   "https://www.wayke.se/objekt/01a1ee62-c147-7cb3-965b-806e1382f5de": {
     "price": 349900
@@ -2131,5 +2131,14 @@
   },
   "https://www.wayke.se/objekt/a86ef8ec-a0f6-4ba0-aa05-acef885751e4": {
     "price": 374800
+  },
+  "https://www.wayke.se/objekt/e1426775-edc1-5dd7-9a58-e98110932d08": {
+    "price": 429500
+  },
+  "https://www.wayke.se/objekt/64f411da-eef9-4d69-95f2-f060640ecdb8": {
+    "price": 429500
+  },
+  "https://www.wayke.se/objekt/4a9f51a3-682e-459a-a51d-a05830ae4c65": {
+    "price": 429500
   }
 }
