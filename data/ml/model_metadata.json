@@ -14,13 +14,13 @@
     "ObservationMonth"
   ],
   "metrics": {
-    "MAE": 22041.01684185502,
-    "RMSE": 37698.90324318196,
-    "R2": 0.591268401396839,
-    "Bias": 1186.9937820093446,
+    "MAE": 22041.016841855013,
+    "RMSE": 37698.90324318195,
+    "R2": 0.5912684013968391,
+    "Bias": 1186.9937820093428,
     "MAPE": 5.034206919914626
   },
-  "trained_at": "2026-12-02T14:29:03.267841+00:00",
+  "trained_at": "2026-12-03T04:38:43.737072+00:00",
   "observations": 7824,
   "training_rows": 7824,
   "validation_training_rows": 6258,
@@ -31,9 +31,9 @@
     "min_group_cars": 30,
     "global": {
       "cars": 1272,
-      "overvaluation_kr": 531.4045137806326,
-      "error_margin_kr": 30268.741982756248,
-      "raw_bias_kr": 531.4045137806326,
+      "overvaluation_kr": 531.40451378063,
+      "error_margin_kr": 30268.741982756314,
+      "raw_bias_kr": 531.40451378063,
       "raw_mae_kr": 22545.561765792674
     },
     "groups": {
@@ -41,35 +41,35 @@
         "cars": 154,
         "overvaluation_kr": 0.0,
         "error_margin_kr": 40691.291720238165,
-        "raw_bias_kr": -181.66678020470647,
-        "raw_mae_kr": 27148.394507118945
+        "raw_bias_kr": -181.6667802047038,
+        "raw_mae_kr": 27148.39450711894
       },
       "530e xdrive touring | 530e xdrive touring": {
         "cars": 39,
         "overvaluation_kr": 16363.259276094279,
         "error_margin_kr": 47081.817987794544,
         "raw_bias_kr": 16363.259276094279,
-        "raw_mae_kr": 27116.252898906627
+        "raw_mae_kr": 27116.25289890663
       },
       "v60 | t6 awd": {
         "cars": 634,
         "overvaluation_kr": 0.0,
         "error_margin_kr": 26858.720511904783,
-        "raw_bias_kr": -587.0918228134182,
+        "raw_bias_kr": -587.0918228134209,
         "raw_mae_kr": 20669.35366902844
       },
       "v60 | t8 awd": {
         "cars": 34,
-        "overvaluation_kr": 22613.8836995533,
-        "error_margin_kr": 38841.40021909759,
-        "raw_bias_kr": 22613.8836995533,
+        "overvaluation_kr": 22613.88369955329,
+        "error_margin_kr": 38841.400219097595,
+        "raw_bias_kr": 22613.88369955329,
         "raw_mae_kr": 49212.94063314345
       },
       "v90 | t6 awd": {
         "cars": 399,
         "overvaluation_kr": 0.0,
-        "error_margin_kr": 28667.21767857142,
-        "raw_bias_kr": -781.1725529795705,
+        "error_margin_kr": 28667.21767857137,
+        "raw_bias_kr": -781.1725529795743,
         "raw_mae_kr": 21217.947201793286
       }
     },
