@@ -14,68 +14,68 @@
     "ObservationMonth"
   ],
   "metrics": {
-    "MAE": 20809.51236845316,
-    "RMSE": 35864.779449834416,
-    "R2": 0.6217871353530304,
-    "Bias": 6539.338662032251,
-    "MAPE": 4.788873712873941
+    "MAE": 20999.323260307996,
+    "RMSE": 39263.35667173969,
+    "R2": 0.5474718604769533,
+    "Bias": 6925.1088135033,
+    "MAPE": 4.8482841041585125
   },
-  "trained_at": "2026-12-04T05:54:26.138277+00:00",
-  "observations": 7962,
-  "training_rows": 7962,
+  "trained_at": "2026-12-04T14:16:01.341898+00:00",
+  "observations": 7991,
+  "training_rows": 7991,
   "validation_training_rows": 6342,
-  "training_latest": "2026-12-04 05:53:51+00:00",
+  "training_latest": "2026-12-04 14:15:31+00:00",
   "calibration": {
     "version": 1,
     "quantile": 0.9,
     "min_group_cars": 30,
     "global": {
-      "cars": 1329,
-      "overvaluation_kr": 6239.1517317974385,
-      "error_margin_kr": 28609.73961380181,
-      "raw_bias_kr": 6239.1517317974385,
-      "raw_mae_kr": 21378.368611507147
+      "cars": 1347,
+      "overvaluation_kr": 6600.2206108704995,
+      "error_margin_kr": 28292.667484367656,
+      "raw_bias_kr": 6600.2206108704995,
+      "raw_mae_kr": 21488.612841518552
     },
     "groups": {
       "330e xdrive touring | 330e xdrive touring": {
-        "cars": 160,
-        "overvaluation_kr": 2706.04424109301,
-        "error_margin_kr": 38742.84773708164,
-        "raw_bias_kr": 2706.04424109301,
-        "raw_mae_kr": 27804.27382423472
+        "cars": 164,
+        "overvaluation_kr": 2582.7033516938873,
+        "error_margin_kr": 38407.50486259178,
+        "raw_bias_kr": 2582.7033516938873,
+        "raw_mae_kr": 27349.21708625015
       },
       "530e xdrive touring | 530e xdrive touring": {
-        "cars": 40,
-        "overvaluation_kr": 11412.902060009475,
-        "error_margin_kr": 48098.979722270735,
-        "raw_bias_kr": 11412.902060009475,
-        "raw_mae_kr": 28790.867211795216
+        "cars": 41,
+        "overvaluation_kr": 13957.537830042585,
+        "error_margin_kr": 47976.67784095312,
+        "raw_bias_kr": 13957.537830042585,
+        "raw_mae_kr": 29931.456080139393
       },
       "v60 | t6 awd": {
-        "cars": 678,
-        "overvaluation_kr": 6294.121888421996,
-        "error_margin_kr": 25392.641504435236,
-        "raw_bias_kr": 6294.121888421996,
-        "raw_mae_kr": 17923.6935368431
+        "cars": 684,
+        "overvaluation_kr": 6391.483740838403,
+        "error_margin_kr": 24923.26244963791,
+        "raw_bias_kr": 6391.483740838403,
+        "raw_mae_kr": 17699.96062160712
       },
       "v60 | t8 awd": {
         "cars": 36,
-        "overvaluation_kr": 24863.398989417998,
-        "error_margin_kr": 38479.407573082106,
-        "raw_bias_kr": 24863.398989417998,
-        "raw_mae_kr": 49219.10047244266
+        "overvaluation_kr": 28969.777414131444,
+        "error_margin_kr": 33392.56872674162,
+        "raw_bias_kr": 28969.777414131444,
+        "raw_mae_kr": 54129.60464208551
       },
       "v90 | t6 awd": {
-        "cars": 404,
-        "overvaluation_kr": 5505.36335238215,
-        "error_margin_kr": 26014.36616349082,
-        "raw_bias_kr": 5505.36335238215,
-        "raw_mae_kr": 21489.786330349583
+        "cars": 411,
+        "overvaluation_kr": 6005.207128091439,
+        "error_margin_kr": 28421.599816353046,
+        "raw_bias_kr": 6005.207128091439,
+        "raw_mae_kr": 21818.91258474974
       }
     },
     "evaluated_from": "2026-11-24 03:15:45+00:00",
-    "evaluated_until": "2026-12-04 05:53:51+00:00"
+    "evaluated_until": "2026-12-04 14:15:31+00:00"
   },
   "metrics_scope": "temporal_holdout_before_full_refit",
-  "test_rows": 1620
+  "test_rows": 1649
 }
