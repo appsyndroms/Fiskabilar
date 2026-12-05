@@ -18493,7 +18493,14 @@
     "fp:87f33a761989d091": "vehicle:00003986",
     "source:bytbil:19574134": "vehicle:00004713",
     "url:https://www.bytbil.com/gavleborgs-lan/personbil-v60-recharge-t6-awd-350hk-b-kamera-google-skinn-nav-100448-19574134": "vehicle:00004713",
-    "fp:2941bd0e46662517": "vehicle:00004713"
+    "fp:2941bd0e46662517": "vehicle:00004713",
+    "reg:DTD87J": "vehicle:00004714",
+    "source:bilweb:493977": "vehicle:00004714",
+    "url:https://bilweb.se/stockholms-lan/volvo-v90-recharge-t6-plus-dark-drag-360kam-lader-2024-kombi-493977": "vehicle:00004714",
+    "fp:78e12d6a3375199c": "vehicle:00004714",
+    "source:bilweb:493953": "vehicle:00001531",
+    "url:https://bilweb.se/ostergotlands-lan/bmw-330-e-3-99-ranta-xdrive-v-dack-ingar-laser-hud-drag-kamera-2024-kombi-493953": "vehicle:00001531",
+    "fp:30688812679161d9": "vehicle:00001531"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -46076,7 +46083,7 @@
         "regnr": "RDJ40E",
         "vin": null
       },
-      "last_seen": "395646",
+      "last_seen": "493953",
       "identifier_strength": "regnr",
       "resolution": {
         "matchningstyp": "regnr",
@@ -103381,6 +103388,24 @@
       "resolution": {
         "matchningstyp": "source_id",
         "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004714": {
+      "created": true,
+      "metadata": {
+        "modell": "v90",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": "DTD87J",
+        "vin": null
+      },
+      "last_seen": "493977",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
         "matched_existing": true,
         "konflikt": false
       }
