@@ -18523,7 +18523,10 @@
     "url:https://bilweb.se/kronobergs-lan/volvo-v60-t6-plus-dark-nordic-edt-2026-kombi-494114": "vehicle:00004718",
     "fp:52afbd45351511c2": "vehicle:00004718",
     "url:https://www.wayke.se/objekt/af8aeaf7-3a26-48f0-acaf-82040d0e7898": "vehicle:00004719",
-    "fp:3b95390cbb20a709": "vehicle:00004719"
+    "fp:3b95390cbb20a709": "vehicle:00004719",
+    "fp:ee071adebb6fda2a": "vehicle:00004102",
+    "fp:6e2e102448923d52": "vehicle:00004701",
+    "fp:5dcc184a74e3602b": "vehicle:00003986"
   },
   "vehicles": {
     "vehicle:00000001": {
