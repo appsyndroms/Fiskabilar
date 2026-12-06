@@ -18500,7 +18500,30 @@
     "fp:78e12d6a3375199c": "vehicle:00004714",
     "source:bilweb:493953": "vehicle:00001531",
     "url:https://bilweb.se/ostergotlands-lan/bmw-330-e-3-99-ranta-xdrive-v-dack-ingar-laser-hud-drag-kamera-2024-kombi-493953": "vehicle:00001531",
-    "fp:30688812679161d9": "vehicle:00001531"
+    "fp:30688812679161d9": "vehicle:00001531",
+    "reg:HWA09K": "vehicle:00004715",
+    "source:bilweb:494120": "vehicle:00004715",
+    "url:https://bilweb.se/kronobergs-lan/volvo-v60-recharge-t6-plus-dark-2023-kombi-494120": "vehicle:00004715",
+    "fp:c606beb923a26e3a": "vehicle:00004715",
+    "fp:753741c11f46405a": "vehicle:00004702",
+    "fp:cf740bec12733427": "vehicle:00003529",
+    "fp:83bc9ae5dfc97001": "vehicle:00002357",
+    "reg:TWZ78C": "vehicle:00004716",
+    "source:bilweb:494118": "vehicle:00004716",
+    "url:https://bilweb.se/kronobergs-lan/volvo-v60-t6-core-bright-2025-kombi-494118": "vehicle:00004716",
+    "fp:ca99e9a097bcfa17": "vehicle:00004716",
+    "url:https://www.wayke.se/objekt/0089d347-9e95-4f13-b838-43480782f418": "vehicle:00004717",
+    "fp:cd8df6e0bd49115f": "vehicle:00004717",
+    "fp:5a231e3354e08486": "vehicle:00004629",
+    "fp:ddd0512c8a4222ec": "vehicle:00004005",
+    "fp:3386d6ede1b78c4c": "vehicle:00003257",
+    "fp:3563e41e038f196d": "vehicle:00002536",
+    "reg:CXW02H": "vehicle:00004718",
+    "source:bilweb:494114": "vehicle:00004718",
+    "url:https://bilweb.se/kronobergs-lan/volvo-v60-t6-plus-dark-nordic-edt-2026-kombi-494114": "vehicle:00004718",
+    "fp:52afbd45351511c2": "vehicle:00004718",
+    "url:https://www.wayke.se/objekt/af8aeaf7-3a26-48f0-acaf-82040d0e7898": "vehicle:00004719",
+    "fp:3b95390cbb20a709": "vehicle:00004719"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -103406,6 +103429,96 @@
       "resolution": {
         "matchningstyp": "regnr",
         "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004715": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2023,
+        "regnr": "HWA09K",
+        "vin": null
+      },
+      "last_seen": "494120",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004716": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2025,
+        "regnr": "TWZ78C",
+        "vin": null
+      },
+      "last_seen": "494118",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004717": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2025,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/0089d347-9e95-4f13-b838-43480782f418",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004718": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": "CXW02H",
+        "vin": null
+      },
+      "last_seen": "494114",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004719": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/af8aeaf7-3a26-48f0-acaf-82040d0e7898",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
         "matched_existing": true,
         "konflikt": false
       }
