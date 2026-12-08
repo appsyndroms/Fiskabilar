@@ -1990,6 +1990,15 @@ def deduplicera(
 
         basbil["kallor"] = kallor
 
+        # Behåll handlare och ort från samma annons. En mer komplett
+        # grundpost ska inte tappa säljaruppgifter från en annan källa.
+        seller = max(grupp, key=lambda row: (
+            bool(row.get("dealer")) + bool(row.get("plats")),
+            bool(row.get("url")) and row.get("url") == basbil.get("url"),
+        ))
+        for field in ("dealer", "plats"):
+            basbil[field] = seller.get(field)
+
         # -------------------------------------------------------
         # URL:er
         # -------------------------------------------------------

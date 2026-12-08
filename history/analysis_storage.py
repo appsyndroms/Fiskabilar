@@ -260,6 +260,8 @@ def spara_annonsobservation(
     post = {
         "typ": "annons",
         "tid": observed_at.astimezone(TIDSZON).isoformat(timespec="seconds") if observed_at else _nu(),
+        "dealer": bil.get("dealer"),
+        "plats": bil.get("plats"),
 
         "vehicle_id": vehicle_id,
 

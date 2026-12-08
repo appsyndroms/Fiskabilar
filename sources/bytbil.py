@@ -146,6 +146,8 @@ def _skapa_bil(
 
     bil = {
         "kalla": "bytbil",
+        "dealer": annons.get("dealer"),
+        "plats": annons.get("plats"),
 
         "url": annons.get(
             "url"

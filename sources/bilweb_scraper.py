@@ -542,6 +542,37 @@ def _redirect_ser_ut_som_annan_sida(
     return ursprungligt_id not in slutlig_url
 
 
+def _saljare_fran_detaljsida(soup, json_ld):
+    """Läs annonsens säljare, aldrig namn/ort från liknande annonser."""
+    for product in json_ld:
+        types = product.get("@type", [])
+        types = [types] if isinstance(types, str) else types
+        if not isinstance(types, list) or not {"Product", "Car", "Vehicle"}.intersection(types):
+            continue
+        offers = product.get("offers") or []
+        offers = [offers] if isinstance(offers, dict) else offers
+        if not isinstance(offers, list):
+            continue
+        for offer in offers:
+            seller = offer.get("seller") if isinstance(offer, dict) else None
+            if not isinstance(seller, dict) or not isinstance(seller.get("name"), str):
+                continue
+            name = " ".join(seller["name"].split())
+            address = seller.get("address") or {}
+            city = address.get("addressLocality") if isinstance(address, dict) else None
+            # Bilweb anger orten direkt under säljarens rubrik.
+            for heading in soup.find_all(["h2", "h3"]):
+                link = heading.find("a", href=True)
+                if link and " ".join(link.get_text(" ", strip=True).split()) == name:
+                    paragraph = heading.find_next_sibling("p")
+                    span = paragraph.find("span") if paragraph else None
+                    if not city and span:
+                        city = span.get_text(" ", strip=True)
+                    break
+            return {"dealer": name, "plats": city if isinstance(city, str) else None}
+    return {"dealer": None, "plats": None}
+
+
 def _ar_timeout(exc: BaseException) -> bool:
     """Requests kan slå in timeout under svarsläsning i ConnectionError."""
     pending = [exc]
@@ -790,6 +821,7 @@ def hamta_pris_mil_fran_detaljsida(
 
     return {
         "pris": pris,
+        **_saljare_fran_detaljsida(soup, json_ld),
         "miltal": miltal,
         "antal_agare": antal_agare,
         "auktion": ar_auktion,

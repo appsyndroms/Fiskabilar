@@ -365,6 +365,8 @@ def hamta_annonser() -> list[dict]:
 
                 bil = {
                     "kalla": "bilweb",
+                    "dealer": resultat.get("dealer"),
+                    "plats": resultat.get("plats"),
 
                     "url": url,
 

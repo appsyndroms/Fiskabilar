@@ -274,9 +274,19 @@ def _hitta_annonsmetadata(
                 else ""
             )
 
+        city = None
+        card = a.find_parent(attrs={"data-model-id": annons_id})
+        if card:
+            for paragraph in card.select("p.uk-text-truncate"):
+                parts = paragraph.get_text(" ", strip=True).split("|")
+                if len(parts) == 3 and miltal_regex.search(parts[1]):
+                    city = rensa_text(parts[2])
+                    break
+
         metadata[annons_id] = {
             "url": url,
             "text": text,
+            "plats": city,
         }
 
     return metadata
@@ -348,6 +358,7 @@ def _berika_produkt_med_metadata(
     if not metadata_i:
         return produkt
 
+    produkt["_bytbil_plats"] = metadata_i.get("plats")
     produkt["_bytbil_url"] = metadata_i.get(
         "url"
     )
@@ -583,6 +594,8 @@ def produkt_till_annons(
 
     return {
         "namn": namn,
+        "dealer": produkt.get("dimension7"),
+        "plats": produkt.get("_bytbil_plats"),
         "annonspris": pris,
         "pris_raw": pris_raw,
         "arsmodell": arsmodell,

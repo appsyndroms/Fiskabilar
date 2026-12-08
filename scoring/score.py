@@ -1,6 +1,7 @@
 """Fyndscore (0-100) och formatering av meddelandetext."""
 
 from config import BILAR
+from notifications.sales_location import sales_location
 
 
 _VISNINGSNAMN = {
@@ -446,6 +447,10 @@ def formatera_notis(
             f"Ca {vardering['diff']:,} kr under marknad"
         ).replace(",", " "),
     ]
+
+    location = sales_location(bil)
+    if location:
+        rader.insert(2, location)
 
     # ---------------------------------------------------------
     # PRISHISTORIK

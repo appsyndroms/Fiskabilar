@@ -30,6 +30,7 @@ from ml.calibration import required_margin, metadata as model_metadata
 from valuation.market_value import _hamta_ml_borpris, berakna_fynd, _ar_leasingannons, MIN_KONTANTPRIS, bygg_marknadsunderlag
 from config import MIN_MIL, MAX_MIL
 from scoring.score import berakna_fyndscore
+from notifications.sales_location import sales_location
 
 from config import (
     DAILY_REPORT_KATALOG,
@@ -340,6 +341,8 @@ def _forandringar(
                     ),
                 "gammalt_pris":
                     gammalt,
+                "dealer": aktuell.get("dealer"),
+                "plats": aktuell.get("plats"),
                 "nytt_pris":
                     nytt,
                 "forandring":
@@ -536,6 +539,8 @@ def _fynd(
                 "score":
                     int(score),
                 "fyndmarginal_kr": margin,
+                "dealer": bil.get("dealer"),
+                "plats": bil.get("plats"),
                 "url":
                     bil.get("url"),
             }
@@ -719,6 +724,9 @@ def _bygg_rapport(
                 )
             )
 
+            if location := sales_location(post):
+                rader.append(f"    {location}")
+
     else:
         rader.append(
             "Inga nya annonser idag."
@@ -759,6 +767,9 @@ def _bygg_rapport(
                 )
             )
 
+            if location := sales_location(item):
+                rader.append(f"    {location}")
+
     else:
         rader.append(
             "Inga prisändringar idag."
@@ -787,6 +798,9 @@ def _bygg_rapport(
                     f"{_kr(post.get('pris'))}"
                 )
             )
+
+            if location := sales_location(post):
+                rader.append(f"    {location}")
 
     else:
         rader.append(
@@ -819,6 +833,9 @@ def _bygg_rapport(
                     "under marknad"
                 )
             )
+
+            if location := sales_location(item):
+                rader.append(f"    {location}")
 
             url = item.get("url")
 
