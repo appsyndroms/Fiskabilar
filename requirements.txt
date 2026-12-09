@@ -1,5 +1,7 @@
 requests>=2.31
 beautifulsoup4>=4.12
 pandas>=2.0
-scikit-learn>=1.4
+# Joblib-modellen måste läsas med samma scikit-learn-version som vid träning.
+# Uppgradera först tillsammans med en avsiktlig omträning av produktionsmodellen.
+scikit-learn==1.9.1
 joblib>=1.3
