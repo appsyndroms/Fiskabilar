@@ -9332,7 +9332,7 @@
     "fp:dc04c48b29403f5f": "vehicle:00002452",
     "url:https://www.wayke.se/objekt/23115c16-a040-492e-ba15-052cd3688da6": "vehicle:00002453",
     "fp:851064223fb6fc3e": "vehicle:00002453",
-    "url:https://www.wayke.se/objekt/dd172d09-8283-4de8-862d-362d2eda9141": "vehicle:00002454",
+    "url:https://www.wayke.se/objekt/dd172d09-8283-4de8-862d-362d2eda9141": "vehicle:00003485",
     "fp:bec321f57494cb21": "vehicle:00002454",
     "url:https://www.wayke.se/objekt/c04e0efe-2f22-40d9-acaa-fac66a37917f": "vehicle:00002455",
     "fp:cc3779755db48869": "vehicle:00002455",
@@ -10535,7 +10535,7 @@
     "fp:b8892d7d1fc3ea56": "vehicle:00002958",
     "url:https://www.wayke.se/objekt/66745f4b-7906-4146-9b20-60ee56c53aa2": "vehicle:00002959",
     "fp:89bb34a720e37a9d": "vehicle:00002959",
-    "fp:5cf7d37741ef52b0": "vehicle:00002454",
+    "fp:5cf7d37741ef52b0": "vehicle:00003485",
     "fp:b33e05a1dcbbaf51": "vehicle:00002492",
     "fp:d677e85c71f354fa": "vehicle:00002512",
     "fp:b15ba0b1480d53c0": "vehicle:00002519",
@@ -18655,7 +18655,7 @@
     "fp:0fd2086fc9e48cd3": "vehicle:00004747",
     "fp:40780583bcbf85f3": "vehicle:00003116",
     "fp:98a2d9ae115098ed": "vehicle:00000775",
-    "fp:5bcd7e81df8fec67": "vehicle:00002454",
+    "fp:5bcd7e81df8fec67": "vehicle:00003485",
     "reg:MFF38B": "vehicle:00004748",
     "source:bilweb:495677": "vehicle:00004748",
     "url:https://bilweb.se/ostergotlands-lan/volvo-v60-t6-plus-dark-nordic-edition-2026-kombi-495677": "vehicle:00004748",
@@ -19088,7 +19088,28 @@
     "fp:1fb59864dd8663f2": "vehicle:00004290",
     "url:https://www.bytbil.com/vasternorrlands-lan/personbil-v90-recharge-t6-awd-core-rantekampanj-4-27-dragkrok-100512-19357594": "vehicle:00001729",
     "url:https://www.bytbil.com/dalarnas-lan/personbil-330e-xdrive-dragkrok-rattvarme-7287-19462833": "vehicle:00002276",
-    "fp:0a6e93bebf509abf": "vehicle:00002276"
+    "fp:0a6e93bebf509abf": "vehicle:00002276",
+    "fp:f2bcf7a6a4f8d178": "vehicle:00003534",
+    "fp:93ec610aa613a453": "vehicle:00004032",
+    "fp:afa7c6c99696bdb6": "vehicle:00003810",
+    "fp:0beff48821bc4308": "vehicle:00003415",
+    "fp:d87de74317058215": "vehicle:00003324",
+    "fp:36f92ef4eb40a0eb": "vehicle:00002939",
+    "fp:1f090ed9f8423e94": "vehicle:00003193",
+    "fp:f7c475cd31219456": "vehicle:00002400",
+    "fp:a32db343171e7cc3": "vehicle:00002958",
+    "fp:0a04026a5fe83948": "vehicle:00002411",
+    "fp:c0b1f9bcfdcbc45c": "vehicle:00002451",
+    "fp:fc66b656141e9a84": "vehicle:00002521",
+    "source:bilweb:498953": "vehicle:00002119",
+    "url:https://bilweb.se/kalmar-lan/volvo-v60-t6-awd-plus-dark-nordic-edition-decemberklipp-2026-kombi-498953": "vehicle:00002119",
+    "fp:0e925973b2176230": "vehicle:00002119",
+    "url:https://www.wayke.se/objekt/719c808e-d2b1-5a7c-8280-4e8625e4b424": "vehicle:00004826",
+    "fp:2b1c8b3c8cc3a107": "vehicle:00004826",
+    "url:https://www.wayke.se/objekt/255af29c-6f08-4280-b7e3-553b892a8b66": "vehicle:00002574",
+    "fp:a0c66f8406445bea": "vehicle:00004088",
+    "url:https://bilweb.se/kronobergs-lan/volvo-v90-recharge-t6-awd-plus-dark-decemberklipp-2024-kombi-485952": "vehicle:00001233",
+    "fp:bce4b1699d48ad79": "vehicle:00004801"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -57258,7 +57279,7 @@
         "regnr": "YJB46U",
         "vin": null
       },
-      "last_seen": "419265",
+      "last_seen": "498953",
       "identifier_strength": "regnr",
       "resolution": {
         "matchningstyp": "regnr",
@@ -65454,7 +65475,7 @@
         "regnr": null,
         "vin": null
       },
-      "last_seen": "https://www.wayke.se/objekt/c8900ae3-b112-4cbb-a443-5114b7306d0d",
+      "last_seen": "https://www.wayke.se/objekt/255af29c-6f08-4280-b7e3-553b892a8b66",
       "identifier_strength": "url",
       "resolution": {
         "matchningstyp": "url",
@@ -81855,14 +81876,17 @@
         "regnr": null,
         "vin": null
       },
-      "last_seen": "https://www.wayke.se/objekt/be0b54cb-3c81-45ac-84e0-ed7167d07c4f",
+      "last_seen": "https://www.wayke.se/objekt/dd172d09-8283-4de8-862d-362d2eda9141",
       "identifier_strength": "url",
       "resolution": {
         "matchningstyp": "url",
         "identifier_strength": "url",
         "matched_existing": true,
         "konflikt": false
-      }
+      },
+      "aliases": [
+        "vehicle:00002454"
+      ]
     },
     "vehicle:00003486": {
       "created": true,
@@ -105998,6 +106022,24 @@
         "matched_existing": true,
         "konflikt": false
       }
+    },
+    "vehicle:00004826": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/719c808e-d2b1-5a7c-8280-4e8625e4b424",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
     }
   },
   "aliases": {
@@ -106019,6 +106061,7 @@
     "vehicle:00002579": "vehicle:00004305",
     "vehicle:00002623": "vehicle:00004306",
     "vehicle:00002838": "vehicle:00004313",
-    "vehicle:00003623": "vehicle:00003719"
+    "vehicle:00003623": "vehicle:00003719",
+    "vehicle:00002454": "vehicle:00003485"
   }
 }
