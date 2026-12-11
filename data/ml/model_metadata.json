@@ -17,10 +17,10 @@
     "MAE": 21534.513281514173,
     "RMSE": 58380.14443718224,
     "R2": 0.02720135335704621,
-    "Bias": 3124.3826041537045,
-    "MAPE": 4.952249194544136
+    "Bias": 3124.382604153704,
+    "MAPE": 4.9522491945441365
   },
-  "trained_at": "2026-12-11T08:31:21.486684+00:00",
+  "trained_at": "2026-12-11T21:45:17.461784+00:00",
   "observations": 8386,
   "training_rows": 8386,
   "validation_training_rows": 6702,
@@ -32,36 +32,36 @@
     "global": {
       "cars": 1356,
       "overvaluation_kr": 4179.295087474488,
-      "error_margin_kr": 26187.736241890638,
+      "error_margin_kr": 26187.736241890696,
       "raw_bias_kr": 4179.295087474488,
       "raw_mae_kr": 22235.30975906429
     },
     "groups": {
       "330e xdrive touring | 330e xdrive touring": {
         "cars": 178,
-        "overvaluation_kr": 5288.345276533851,
+        "overvaluation_kr": 5288.34527653385,
         "error_margin_kr": 32548.57193179942,
-        "raw_bias_kr": 5288.345276533851,
-        "raw_mae_kr": 32109.820292692653
+        "raw_bias_kr": 5288.34527653385,
+        "raw_mae_kr": 32109.820292692664
       },
       "530e xdrive touring | 530e xdrive touring": {
         "cars": 37,
         "overvaluation_kr": 0.0,
-        "error_margin_kr": 33686.73574007932,
-        "raw_bias_kr": -1526.822841079808,
+        "error_margin_kr": 33686.73574007939,
+        "raw_bias_kr": -1526.822841079805,
         "raw_mae_kr": 26994.110588778698
       },
       "v60 | t6 awd": {
         "cars": 695,
-        "overvaluation_kr": 1965.8542608199534,
+        "overvaluation_kr": 1965.8542608199523,
         "error_margin_kr": 22434.563651878427,
-        "raw_bias_kr": 1965.8542608199534,
+        "raw_bias_kr": 1965.8542608199523,
         "raw_mae_kr": 16109.668810817868
       },
       "v90 | t6 awd": {
         "cars": 406,
         "overvaluation_kr": 4975.4062280765265,
-        "error_margin_kr": 23790.15493263772,
+        "error_margin_kr": 23790.154932637663,
         "raw_bias_kr": 4975.4062280765265,
         "raw_mae_kr": 24143.146897285533
       }
