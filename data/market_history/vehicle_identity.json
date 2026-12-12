@@ -19405,7 +19405,32 @@
     "fp:ad454aa7fb248213": "vehicle:00002284",
     "source:bytbil:19585371": "vehicle:00004890",
     "url:https://www.bytbil.com/stockholms-lan/personbil-v60-recharge-t6-350hk-awd-core-edition-drag-10701-19585371": "vehicle:00004890",
-    "fp:e331d4c9f5fe5011": "vehicle:00004890"
+    "fp:e331d4c9f5fe5011": "vehicle:00004890",
+    "fp:c799276a94836799": "vehicle:00004868",
+    "url:https://www.wayke.se/objekt/0298315d-9e7e-5cc6-b6fe-9eae0dffcc25": "vehicle:00004891",
+    "fp:8e0d68721a493d36": "vehicle:00004891",
+    "reg:FHP07K": "vehicle:00004892",
+    "source:bilweb:501981": "vehicle:00004892",
+    "url:https://bilweb.se/stockholms-lan/volvo-v60-t6-plus-dark-nordic-lader-360kam-h-k-blis-1-99-ranta-2026-kombi-501981": "vehicle:00004892",
+    "fp:dfe1a7f60cb00900": "vehicle:00004892",
+    "url:https://bilweb.se/stockholms-lan/volvo-v60-t6-plus-dark-nordic-edition-2026-kombi-497224": "vehicle:00004775",
+    "url:https://www.wayke.se/objekt/e6139fd1-8ab1-4f9c-bfbd-b9128fc89b2d": "vehicle:00004893",
+    "fp:77573fddb787462a": "vehicle:00004893",
+    "fp:0f3e5f9903f51885": "vehicle:00004845",
+    "fp:860d4ca7be9d0283": "vehicle:00004846",
+    "fp:fa5f972ad00f1089": "vehicle:00004852",
+    "fp:ced428662cb40245": "vehicle:00003970",
+    "reg:BBN92Z": "vehicle:00004894",
+    "source:bilweb:501924": "vehicle:00004894",
+    "url:https://bilweb.se/kalmar-lan/volvo-v90-recharge-t6-awd-skinn-h-k-ljud-drag-moms-2024-kombi-501924": "vehicle:00004894",
+    "fp:111ab8af145caa55": "vehicle:00004894",
+    "source:bytbil:19577330": "vehicle:00004895",
+    "url:https://www.bytbil.com/stockholms-lan/personbil-v60-recharge-t6-awd-350hk-corebright-privat-foretagsleasing-8546-19577330": "vehicle:00004895",
+    "fp:a084be2743077653": "vehicle:00004895",
+    "source:bytbil:19587317": "vehicle:00004896",
+    "url:https://www.bytbil.com/vastra-gotalands-lan/personbil-330e-xdrive-touring-3-95-ranta-m-sport-pro-pano-drag-sespec-7816-19587317": "vehicle:00004896",
+    "fp:77f6156afe01c6ea": "vehicle:00004896",
+    "url:https://www.bytbil.com/skane-lan/personbil-330e-xdrive-m-sport-adaptiv-farthallare-drag-4-95-1138-19065023": "vehicle:00002082"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -107481,6 +107506,114 @@
         "vin": null
       },
       "last_seen": "19585371",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004891": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2025,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/0298315d-9e7e-5cc6-b6fe-9eae0dffcc25",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004892": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": "FHP07K",
+        "vin": null
+      },
+      "last_seen": "501981",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004893": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/e6139fd1-8ab1-4f9c-bfbd-b9128fc89b2d",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004894": {
+      "created": true,
+      "metadata": {
+        "modell": "v90",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": "BBN92Z",
+        "vin": null
+      },
+      "last_seen": "501924",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004895": {
+      "created": true,
+      "metadata": {
+        "modell": "V60",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19577330",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004896": {
+      "created": true,
+      "metadata": {
+        "modell": "330e xDrive Touring",
+        "variant": "330e xDrive Touring",
+        "arsmodell": 2024,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19587317",
       "identifier_strength": "source_id",
       "resolution": {
         "matchningstyp": "source_id",
