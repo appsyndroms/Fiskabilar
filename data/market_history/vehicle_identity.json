@@ -19430,7 +19430,17 @@
     "source:bytbil:19587317": "vehicle:00004896",
     "url:https://www.bytbil.com/vastra-gotalands-lan/personbil-330e-xdrive-touring-3-95-ranta-m-sport-pro-pano-drag-sespec-7816-19587317": "vehicle:00004896",
     "fp:77f6156afe01c6ea": "vehicle:00004896",
-    "url:https://www.bytbil.com/skane-lan/personbil-330e-xdrive-m-sport-adaptiv-farthallare-drag-4-95-1138-19065023": "vehicle:00002082"
+    "url:https://www.bytbil.com/skane-lan/personbil-330e-xdrive-m-sport-adaptiv-farthallare-drag-4-95-1138-19065023": "vehicle:00002082",
+    "fp:5b13912dbbfe77d4": "vehicle:00003696",
+    "fp:6327a53fb1382133": "vehicle:00001795",
+    "fp:b34dc4f323142a54": "vehicle:00001255",
+    "url:https://www.bytbil.com/skane-lan/personbil-v60-t6-plus-bright-edition-dragkrok-lader-1789-19468542": "vehicle:00002881",
+    "fp:1d3fd410f2eb80be": "vehicle:00002881",
+    "url:https://www.bytbil.com/skane-lan/personbil-v60-t6-plus-dark-nordic-edition-dragkrok-1791-19459735": "vehicle:00003848",
+    "fp:598dcb4b2614bc28": "vehicle:00004879",
+    "source:bytbil:19567584": "vehicle:00004897",
+    "url:https://www.bytbil.com/skane-lan/personbil-v60-t6-plus-dark-nordic-edition-dragkrok-lader-1253-19567584": "vehicle:00004897",
+    "fp:a89c424ca3269052": "vehicle:00004897"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -107614,6 +107624,24 @@
         "vin": null
       },
       "last_seen": "19587317",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004897": {
+      "created": true,
+      "metadata": {
+        "modell": "V60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19567584",
       "identifier_strength": "source_id",
       "resolution": {
         "matchningstyp": "source_id",
