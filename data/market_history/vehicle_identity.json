@@ -19440,7 +19440,17 @@
     "fp:598dcb4b2614bc28": "vehicle:00004879",
     "source:bytbil:19567584": "vehicle:00004897",
     "url:https://www.bytbil.com/skane-lan/personbil-v60-t6-plus-dark-nordic-edition-dragkrok-lader-1253-19567584": "vehicle:00004897",
-    "fp:a89c424ca3269052": "vehicle:00004897"
+    "fp:a89c424ca3269052": "vehicle:00004897",
+    "fp:eb90dec996585e0b": "vehicle:00004864",
+    "fp:75a2f7c9471cff22": "vehicle:00004567",
+    "fp:af80c8c6430710ab": "vehicle:00004871",
+    "fp:28bf4c44ab412654": "vehicle:00004327",
+    "fp:21311e37dee275ad": "vehicle:00004892",
+    "fp:0625a22f3c6150df": "vehicle:00004843",
+    "url:https://www.wayke.se/objekt/a866162b-2348-4e97-87a0-d022820fceef": "vehicle:00004898",
+    "fp:7433207af656a7af": "vehicle:00004898",
+    "fp:7fca699c377f8417": "vehicle:00002659",
+    "fp:1bdf9cb4491cc797": "vehicle:00000984"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -107646,6 +107656,24 @@
       "resolution": {
         "matchningstyp": "source_id",
         "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004898": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/a866162b-2348-4e97-87a0-d022820fceef",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
         "matched_existing": true,
         "konflikt": false
       }
