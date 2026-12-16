@@ -19968,7 +19968,8 @@
     "reg:CSC02K": "vehicle:00005013",
     "source:bilweb:505424": "vehicle:00005013",
     "url:https://bilweb.se/vastra-gotalands-lan/bmw-530-e-xdrive-m-sport-3-89-rantekampanj-h-k-hud-292hk-2024-kombi-505424": "vehicle:00005013",
-    "fp:9eca94b9b017ee16": "vehicle:00005013"
+    "fp:9eca94b9b017ee16": "vehicle:00005013",
+    "fp:3ab8168a79f4fa24": "vehicle:00004972"
   },
   "vehicles": {
     "vehicle:00000001": {
