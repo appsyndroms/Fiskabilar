@@ -112,7 +112,7 @@ def run(build_only: bool = False) -> int:
             if not build_only:
                 collection_file = LOCAL / "collection-status.json"
                 collection_file.unlink(missing_ok=True)
-                step("Datainsamling och fyndanalys", ["main.py", "--evening", "--log-level", "INFO",
+                step("Datainsamling", ["main.py", "--evening", "--collect-only", "--log-level", "INFO",
                                                      "--collection-status", str(collection_file)])
                 collection = json.loads(collection_file.read_text())
                 observed_at = datetime.fromisoformat(collection["observed_at"])
@@ -125,11 +125,13 @@ def run(build_only: bool = False) -> int:
                 save_status(status)
                 if day != status["started_date"]:
                     print(f"Insamlingen avslutades efter midnatt; rapportdatum är {day}.", flush=True)
-                step("Fyndutfall", ["scripts/analysera_fyndutfall.py"])
                 step("Träna ML-modell och diagnostik", ["-m", "ml.train_market_model"])
                 archive_valuations()
                 step("ML-värderingar", ["-m", "ml.generate_ml_valuation"])
                 (LOCAL / "valuation-month.txt").write_text(datetime.now(TZ).strftime("%Y-%m"))
+                step("Gemensam fyndbedömning utan mejl", ["-m", "reporting.notify_findings",
+                                                        "--collection-status", str(collection_file), "--no-email"])
+                step("Fyndutfall", ["scripts/analysera_fyndutfall.py"])
                 step("Daglig rapport", ["-m", "reporting.daily_market_report", "--date", day, "--no-email"])
                 from reporting.daily_market_report import _las_dagens_logg
                 report = _las_dagens_logg(day)

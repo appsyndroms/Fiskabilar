@@ -67,12 +67,12 @@ from pipeline.diagnostics import (
 )
 
 
-def main(evening: bool = False):
+def main(evening: bool = False, *, collect_only: bool = False, run_now: bool = False):
     info(
         "\n=== Bilfyndfilter startar ===\n"
     )
 
-    if not evening and not inom_aktiv_tid():
+    if not (evening or run_now) and not inom_aktiv_tid():
         info(
             "Utanför aktiv tid. Avslutar."
         )
@@ -221,6 +221,13 @@ def main(evening: bool = False):
     # MARKNAD
     # ------------------------------------------------------------
 
+    if collect_only:
+        # Träna på den färska insamlingen innan rapport och fyndmejl
+        # gör sin gemensamma bedömning. Inga notiser markeras här.
+        spara_state(state)
+        return {"observed_at": observed_at.isoformat(timespec="seconds"),
+                "date": observed_at.date().isoformat(), "ads": len(bilar)}
+
     marknadsunderlag = bygg_marknadsunderlag(
         bilar
     )
@@ -282,9 +289,11 @@ if __name__ == "__main__":
                         help="Kör datainsamlingen även efter kl. 22.")
     parser.add_argument("--collection-status", type=Path,
                         help="Spara datum och tid för en fullständigt lyckad insamling.")
+    parser.add_argument("--collect-only", action="store_true", help="Samla data inför modellträningen; bedöm fynd separat efteråt.")
+    parser.add_argument("--run-now", action="store_true", help="Utför en uttryckligen startad körning även utanför schemats tidsfönster.")
     args, _ = parser.parse_known_args()
     configure_from_argv()
-    result = main(evening=args.evening)
+    result = main(evening=args.evening, collect_only=args.collect_only, run_now=args.run_now)
     if args.collection_status and result:
         args.collection_status.parent.mkdir(parents=True, exist_ok=True)
         with atomic_output(args.collection_status) as temporary:

@@ -106,7 +106,8 @@ def _hamta_ml_borpris(
         return None
     if model_metadata().get("calibration"):
         # Använd bilens faktiska miltal, inte närmaste gamla rutnätsrad.
-        prediction = prediktera_borpris(modell, miltal, arsmodell, variant)
+        options = {"as_of": bil["valuation_at"]} if bil.get("valuation_at") else {}
+        prediction = prediktera_borpris(modell, miltal, arsmodell, variant, **options)
         if prediction is None:
             raise RuntimeError("Den kalibrerade modellens prediktion saknas.")
         return int(round(prediction))

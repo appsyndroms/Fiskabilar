@@ -39,7 +39,7 @@ def build_current_findings(dataset: pd.DataFrame, model, as_of=None) -> pd.DataF
     days = current["Tid"].dt.tz_convert("Europe/Stockholm").dt.date
     current = current.loc[days == days.max()].reset_index(drop=True)
     pricing_rows = current.copy()
-    pricing_rows["Tid"] = cutoff
+    pricing_rows["Tid"] = current["Tid"].max() if as_of is None else cutoff
     predictions = model.predict(build_features(pricing_rows))
     profile = getattr(model, "calibration_", None)
     profile = profile if isinstance(profile, dict) else None

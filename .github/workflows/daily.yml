@@ -35,19 +35,32 @@ jobs:
       - name: Installera beroenden
         run: python -m pip install -r requirements.txt
 
-      - name: Hämta annonser och mejla nya fynd
+      - name: Hämta annonser inför modellträningen
+        run: |
+          rm -f .local/finding-collection.json
+          python -u main.py --collect-only --run-now --collection-status .local/finding-collection.json --log-level INFO
+
+      - name: Träna ML-modellen
+        run: python -u -m ml.train_market_model
+
+      - name: Uppdatera ML-värderingar
+        run: python -u -m ml.generate_ml_valuation
+
+      - name: Bedöm samma fynd som rapporten och mejla nya notifieringar
+        id: notify
         env:
           EPOST_LOSENORD: ${{ secrets.EPOST_LOSENORD }}
         run: |
           python -c 'import os; assert os.environ.get("EPOST_LOSENORD", "").strip(), "GitHub-hemligheten EPOST_LOSENORD saknas; fyndmejl kan inte skickas."'
-          python -u main.py
+          python -u -m reporting.notify_findings --collection-status .local/finding-collection.json
 
       - name: Uppdatera fyndutfall
         run: python -u scripts/analysera_fyndutfall.py
 
-      # Spara notifieringsstatus före ML så att träningsfel inte orsakar
-      # upprepade mejl om samma fynd i nästa körning.
-      - name: Spara historik, state och skickade fyndnotiser
+      # Även ett delvis misslyckat mejlsteg måste spara redan skickade
+      # notifieringar, så att de inte skickas igen i nästa körning.
+      - name: Spara modell, historik och skickade fyndnotiser
+        if: ${{ always() && !cancelled() && (steps.notify.outcome == 'success' || steps.notify.outcome == 'failure') }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -56,25 +69,7 @@ jobs:
             echo "Ingen dataförändring att spara."
             exit 0
           fi
-          git commit -m "Uppdaterar fyndhistorik och notifieringsstatus"
-          git fetch origin main
-          git rebase origin/main
-          git push origin HEAD:main
-
-      - name: Träna ML-modellen
-        run: python -u -m ml.train_market_model
-
-      - name: Uppdatera ML-värderingar
-        run: python -u -m ml.generate_ml_valuation
-
-      - name: Spara modell och värderingar
-        run: |
-          git add data/ml/ data/ml_valuation.jsonl
-          if git diff --cached --quiet; then
-            echo "Ingen modellförändring att spara."
-            exit 0
-          fi
-          git commit -m "Uppdaterar ML efter fyndkontroll"
+          git commit -m "Uppdaterar fyndkontroll, modell och notifieringsstatus"
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main

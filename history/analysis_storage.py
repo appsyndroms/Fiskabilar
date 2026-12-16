@@ -262,6 +262,10 @@ def spara_annonsobservation(
         "tid": observed_at.astimezone(TIDSZON).isoformat(timespec="seconds") if observed_at else _nu(),
         "dealer": bil.get("dealer"),
         "plats": bil.get("plats"),
+        "urls": bil.get("urls") or ([bil["url"]] if bil.get("url") else []),
+        "kallor": bil.get("kallor") or ([bil["kalla"]] if bil.get("kalla") else []),
+        "marke_slug": bil.get("marke_slug"),
+        "modell_slug": bil.get("modell_slug"),
 
         "vehicle_id": vehicle_id,
 

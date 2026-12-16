@@ -65,6 +65,13 @@ class EveningTests(unittest.TestCase):
                 report_command = next(command for command in commands if "reporting.daily_market_report" in command)
                 self.assertEqual(report_command[report_command.index("--date") + 1], expected_day)
                 self.assertIn("--no-email", report_command)
+                collect = next(command for command in commands if "main.py" in command)
+                self.assertIn("--collect-only", collect)
+                train = next(i for i, command in enumerate(commands) if "ml.train_market_model" in command)
+                evaluate = next(i for i, command in enumerate(commands) if "reporting.notify_findings" in command)
+                self.assertLess(train, evaluate)
+                self.assertLess(evaluate, commands.index(report_command))
+                self.assertIn("--no-email", commands[evaluate])
 
     def test_old_collection_manifest_cannot_allow_report_after_missing_new_manifest(self):
         (self.local / "collection-status.json").write_text('{"date":"2026-11-19"}')

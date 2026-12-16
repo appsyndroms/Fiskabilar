@@ -32,11 +32,12 @@ class CollectionSnapshotTests(unittest.TestCase):
             stack.enter_context(patch.object(app, "ladda_state", return_value={}))
             stack.enter_context(patch.object(app, "bygg_historikindex", return_value={}))
             stack.enter_context(patch.object(app, "bygg_marknadsunderlag", return_value={}))
-            stack.enter_context(patch.object(app, "processa_kandidater", return_value=({}, [])))
+            analyze = stack.enter_context(patch.object(app, "processa_kandidater", return_value=({}, [])))
             save = stack.enter_context(patch.object(app, "spara_annonsobservation"))
-            result = app.main(evening=True)
+            result = app.main(evening=True, collect_only=True)
         self.assertEqual(result, {"date": "2026-11-21", "observed_at": finish.isoformat(), "ads": 2})
         self.assertEqual(save.call_count, 2)
+        analyze.assert_not_called()
         for args in save.call_args_list:
             self.assertEqual(args.kwargs["observed_at"], finish)
 

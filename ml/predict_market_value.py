@@ -48,6 +48,7 @@ def prediktera_borpris(
     mil: float | int,
     arsmodell: int,
     variant: str,
+    *, as_of=None,
 ) -> float | None:
     """
     Predikterar bör-pris.
@@ -92,6 +93,7 @@ def prediktera_borpris(
             mil=mil,
             arsmodell=arsmodell,
             variant=variant,
+            now=as_of,
         )
 
         features = build_features(

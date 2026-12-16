@@ -1,8 +1,8 @@
 """
 Daglig marknadsrapport för Fiskabilar.
 
-Rapporten körs separat från fyndmotorn och läser den redan sparade
-marknadshistoriken.
+Rapporten och fyndmejlen använder samma fyndbedömning av den sparade
+marknadshistoriken efter modellträningen.
 
 Rapporten sammanfattar:
 - nya annonser
@@ -406,6 +406,7 @@ def _fyndfeedback() -> list[dict]:
 
 def _fynd(
     datum: str,
+    *, include_details: bool = False,
 ) -> list[dict]:
 
     annonser = (
@@ -458,6 +459,9 @@ def _fynd(
 
     resultat = []
     market = bygg_marknadsunderlag([dict(car, annonspris=car.get("pris")) for car in dagens.values()]) if model_metadata().get("calibration") else None
+    # Modellens tidsfeature måste vara lika i rapport och fyndmejl, även
+    # om de körs vid olika klockslag på samma insamlade underlag.
+    valuation_at = max((_parse_tid(car.get("tid")) for car in dagens.values()), default=None)
 
     for (
         vehicle_id,
@@ -466,7 +470,7 @@ def _fynd(
 
         # Med kalibrerad modell värderas dagens hela bestånd på nytt.
         # Rapporten ska inte begränsas till gårdagens fyndkandidater.
-        car = dict(bil, annonspris=bil.get("pris"))
+        car = dict(bil, annonspris=bil.get("pris"), valuation_at=valuation_at)
         calibrated = bool(model_metadata().get("calibration"))
         prediction = _hamta_ml_borpris(car) if calibrated else None
         if calibrated and prediction is not None:
@@ -545,6 +549,9 @@ def _fynd(
                     bil.get("url"),
             }
         )
+
+        if include_details:
+            resultat[-1].update(car=dict(car, vehicle_id=vehicle_id), valuation=vardering)
 
     resultat.sort(
         key=lambda item:
