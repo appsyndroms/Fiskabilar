@@ -636,7 +636,7 @@
     "price": 597500
   },
   "https://www.wayke.se/objekt/d6b131cd-b164-44ed-9f53-70d469700cae": {
-    "price": 445800
+    "price": 429500
   },
   "https://www.bytbil.com/stockholms-lan/personbil-v60-recharge-t6-awd-geartronic-core-edition-euro-6-5255-19396492": {
     "price": 379900
@@ -1308,7 +1308,7 @@
     "price": 439000
   },
   "https://www.wayke.se/objekt/35d46fab-539c-483f-9a9f-4c527ad2a643": {
-    "price": 409000
+    "price": 399000
   },
   "https://www.wayke.se/objekt/7de1c217-09ca-481d-9834-68855b8384ef": {
     "price": 439900
@@ -1350,7 +1350,7 @@
     "price": 429000
   },
   "https://www.wayke.se/objekt/1786d213-d20f-4cb6-84e0-a1cd1959a679": {
-    "price": 399000
+    "price": 389000
   },
   "https://www.wayke.se/objekt/3749c12d-e1d6-43df-854d-dfcac8cfedde": {
     "price": 439900
@@ -1377,7 +1377,7 @@
     "price": 459900
   },
   "https://www.wayke.se/objekt/408b06c4-e4f7-4326-a98a-a8240eee8781": {
-    "price": 439900
+    "price": 399900
   },
   "https://www.wayke.se/objekt/9407df0a-2872-476f-ba6d-d45a128a50f7": {
     "price": 464900
@@ -1566,7 +1566,7 @@
     "price": 494900
   },
   "https://www.wayke.se/objekt/93900d3a-f178-41e2-a361-3a5426eb35f8": {
-    "price": 305000
+    "price": 294900
   },
   "https://bilweb.se/stockholms-lan/bmw-530-e-m-sport-xdrive-touring-shadow-l-drag-pvarmare-h-k-moms-2024-kombi-435517": {
     "price": 399900
@@ -1761,7 +1761,7 @@
     "price": 375900
   },
   "https://www.wayke.se/objekt/632b162d-0675-4361-bf2c-908d63b05d68": {
-    "price": 349900
+    "price": 339900
   },
   "https://bilweb.se/hallands-lan/volvo-v90-t6-plus-dark-nordic-edition-360-h-k-dragkrok-2026-kombi-420505": {
     "price": 489500
@@ -1887,7 +1887,7 @@
     "price": 397900
   },
   "https://www.wayke.se/objekt/d5c29013-efa6-4acf-be64-ed5619b6a20f": {
-    "price": 339990
+    "price": 321990
   },
   "https://bilweb.se/ostergotlands-lan/volvo-v90-t6-core-edition-ii-2025-kombi-448720": {
     "price": 439900
@@ -2185,5 +2185,50 @@
   },
   "https://www.bytbil.com/skane-lan/personbil-330e-xdrive-m-sport-adaptiv-farthallare-drag-4-95-1138-19065023": {
     "price": 459000
+  },
+  "https://bilweb.se/stockholms-lan/bmw-330-e-xdrive-touring-4-99-pdc-navi-carplay-2024-kombi-466763": {
+    "price": 321990
+  },
+  "https://www.wayke.se/objekt/7be17b42-f3de-4f36-91ae-9ff1ba4baefd": {
+    "price": 419700
+  },
+  "https://www.bytbil.com/stockholms-lan/personbil-330e-xdrive-touring-295hk-dragkrok-b-kamera-navi-varmare-8546-19584991": {
+    "price": 419700
+  },
+  "https://bilweb.se/stockholms-lan/bmw-330-e-xdrive-touring-295hk-dragkrok-b-kamera-navi-varmare-2025-kombi-503354": {
+    "price": 419700
+  },
+  "https://bilweb.se/stockholms-lan/bmw-330-e-xdrive-touring-sport-lci-drag-carplay-widescreen-2024-kombi-485410": {
+    "price": 304900
+  },
+  "https://www.wayke.se/objekt/01a2174a-6897-770e-a753-053cfbc3460f": {
+    "price": 304900
+  },
+  "https://www.wayke.se/objekt/1fea55e4-2c23-4f57-8e4f-942a9690e128": {
+    "price": 340000
+  },
+  "https://www.wayke.se/objekt/01a2799a-0df8-77b5-a1e0-5996e037cd88": {
+    "price": 389900
+  },
+  "https://www.bytbil.com/ostergotlands-lan/personbil-v90-t6-core-edition-1478-19590797": {
+    "price": 389900
+  },
+  "https://bilweb.se/ostergotlands-lan/volvo-v90-t6-core-edition-2025-kombi-503772": {
+    "price": 389900
+  },
+  "https://bilweb.se/stockholms-lan/volvo-v90-t6-awd-moms-1-agare-core-bright-b-kamera-p-varmare-drag-2025-kombi-492969": {
+    "price": 388900
+  },
+  "https://www.wayke.se/objekt/2609459f-23a2-4ffa-90d1-aebc1c7a6b05": {
+    "price": 301990
+  },
+  "https://bilweb.se/stockholms-lan/volvo-v60-recharge-t6-awd-core-edition-2024-kombi-504118": {
+    "price": 344900
+  },
+  "https://bilweb.se/hallands-lan/volvo-v90-t6-core-edition-ii-2025-kombi-489552": {
+    "price": 389900
+  },
+  "https://www.wayke.se/objekt/01a236f8-6970-7d6a-8672-285a73399581": {
+    "price": 389900
   }
 }
