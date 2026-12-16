@@ -19867,7 +19867,31 @@
     "url:https://www.wayke.se/objekt/7be17b42-f3de-4f36-91ae-9ff1ba4baefd": "vehicle:00004974",
     "url:https://www.wayke.se/objekt/01a2174a-6897-770e-a753-053cfbc3460f": "vehicle:00004501",
     "url:https://www.wayke.se/objekt/01a2799a-0df8-77b5-a1e0-5996e037cd88": "vehicle:00004969",
-    "url:https://www.wayke.se/objekt/01a236f8-6970-7d6a-8672-285a73399581": "vehicle:00004652"
+    "url:https://www.wayke.se/objekt/01a236f8-6970-7d6a-8672-285a73399581": "vehicle:00004652",
+    "url:https://www.wayke.se/objekt/b4707b16-edc5-4536-9e96-157c11ef9989": "vehicle:00004991",
+    "fp:dfa0deac491dbbf1": "vehicle:00004991",
+    "url:https://www.wayke.se/objekt/53391998-5cc3-5030-bf10-b6bb4d455db1": "vehicle:00004992",
+    "fp:e35822eb3646f0c1": "vehicle:00004992",
+    "source:bilweb:505150": "vehicle:00004257",
+    "url:https://bilweb.se/hallands-lan/volvo-v60-t6-plus-dark-nordic-edt-360-teknikpaket-lader-2026-kombi-505150": "vehicle:00004257",
+    "fp:967881d1191c6307": "vehicle:00004951",
+    "url:https://bilweb.se/ostergotlands-lan/volvo-v60-t6-plus-bright-nordic-edition-drag-2026-kombi-503681": "vehicle:00004957",
+    "url:https://www.wayke.se/objekt/89320f22-11e5-4e99-b989-1f981b2df739": "vehicle:00004993",
+    "fp:a127f8a3a680dfcb": "vehicle:00004993",
+    "reg:CWA36X": "vehicle:00004994",
+    "source:bilweb:505129": "vehicle:00004994",
+    "url:https://bilweb.se/sodermanlands-lan/volvo-v90-recharge-t6-awd-core-varm-h-k-360-skinn-drag-moms-2024-kombi-505129": "vehicle:00004994",
+    "fp:2684ef3615bb143f": "vehicle:00004994",
+    "url:https://www.wayke.se/objekt/5bf81d11-2574-45c3-852f-c7d9c32ce294": "vehicle:00004995",
+    "fp:a7bfcd849672d7fe": "vehicle:00004995",
+    "url:https://bilweb.se/ostergotlands-lan/volvo-v90-t6-core-edition-360-kamera-drag-2025-kombi-503772": "vehicle:00004969",
+    "url:https://bilweb.se/sodermanlands-lan/volvo-v90-t6-plus-dark-edition-360-kamera-h-k-drag-lader-2025-kombi-500304": "vehicle:00004852",
+    "url:https://bilweb.se/sodermanlands-lan/volvo-v90-t6-core-edition-ii-360-kamera-dragkrok-2025-kombi-466952": "vehicle:00004016",
+    "reg:WCH30S": "vehicle:00004996",
+    "source:bilweb:505250": "vehicle:00004996",
+    "url:https://bilweb.se/stockholms-lan/volvo-v90-t6-plus-dark-nordic-edition-drag-360kamera-2026-kombi-505250": "vehicle:00004996",
+    "fp:23d4a10ed1d9a46f": "vehicle:00004996",
+    "fp:1a3829e45ac757ad": "vehicle:00004022"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -96539,7 +96563,7 @@
         "regnr": "HSX77Y",
         "vin": null
       },
-      "last_seen": "476502",
+      "last_seen": "505150",
       "identifier_strength": "regnr",
       "resolution": {
         "matchningstyp": "regnr",
@@ -109747,6 +109771,114 @@
       "resolution": {
         "matchningstyp": "source_id",
         "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004991": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2023,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/b4707b16-edc5-4536-9e96-157c11ef9989",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004992": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/53391998-5cc3-5030-bf10-b6bb4d455db1",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004993": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/89320f22-11e5-4e99-b989-1f981b2df739",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004994": {
+      "created": true,
+      "metadata": {
+        "modell": "v90",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": "CWA36X",
+        "vin": null
+      },
+      "last_seen": "505129",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004995": {
+      "created": true,
+      "metadata": {
+        "modell": "v90",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/5bf81d11-2574-45c3-852f-c7d9c32ce294",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00004996": {
+      "created": true,
+      "metadata": {
+        "modell": "v90",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": "WCH30S",
+        "vin": null
+      },
+      "last_seen": "505250",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
         "matched_existing": true,
         "konflikt": false
       }
