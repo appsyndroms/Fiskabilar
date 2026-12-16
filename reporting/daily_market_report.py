@@ -26,7 +26,7 @@ from zoneinfo import ZoneInfo
 from pathlib import Path
 
 from app_logging.logger import always, error
-from ml.calibration import required_margin, metadata as model_metadata
+from ml.calibration import required_margin, metadata as model_metadata, require_strict_finding_model
 from valuation.market_value import _hamta_ml_borpris, berakna_fynd, _ar_leasingannons, MIN_KONTANTPRIS, bygg_marknadsunderlag
 from config import MIN_MIL, MAX_MIL
 from scoring.score import berakna_fyndscore
@@ -408,6 +408,8 @@ def _fynd(
     datum: str,
     *, include_details: bool = False,
 ) -> list[dict]:
+
+    require_strict_finding_model(model_metadata())
 
     annonser = (
         _senaste_per_dag_och_bil(

@@ -10,6 +10,7 @@ from zoneinfo import ZoneInfo
 import joblib
 from history.identity import canonical_vehicle_id
 import pandas as pd
+from scoring.score import FINDING_CONTEXT_FIELDS
 from sklearn.compose import ColumnTransformer
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.impute import SimpleImputer
@@ -169,7 +170,7 @@ def _bygg_dataset(df: pd.DataFrame) -> pd.DataFrame:
 
     # Metadata för samma jämförelse- och poängregler i alla liveflöden.
     # Dessa kolumner ingår inte i modellens FEATURES.
-    for field in ("utrustningsniva", "dragkrok", "varmare", "volvo_selekt", "stor_batteri"):
+    for field in FINDING_CONTEXT_FIELDS:
         resultat[field] = df[field] if field in df else None
 
     # Identitet används endast för deduplicering/split,
@@ -238,7 +239,7 @@ def _deduplicera_dataset(
         resultat["Identity"].notna()
     )
 
-    fields = [f for f in ("utrustningsniva", "dragkrok", "varmare", "volvo_selekt", "stor_batteri") if f in resultat]
+    fields = [f for f in FINDING_CONTEXT_FIELDS if f in resultat]
     if fields:
         # En senare värdeobservation saknar ofta annonsens metadata. För den
         # framåt från tidigare observationer av samma bil, aldrig bakåt i tiden.

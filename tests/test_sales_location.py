@@ -89,7 +89,7 @@ class SalesLocationTests(unittest.TestCase):
             storage.spara_annonsobservation(car)
             row = json.loads(next(Path(directory).glob("*.jsonl")).read_text())
         value = {"niva": "FYND", "marknadsvarde": 460000, "diff": 60000, "fyndmarginal_kr": 50000}
-        with patch.object(report, "_annonsobservationer", return_value=[row]), patch.object(report, "_varderingar", return_value=[]), patch.object(report, "_fyndfeedback", return_value=[]), patch.object(report, "canonical_vehicle_id", side_effect=lambda x: x), patch.object(report, "model_metadata", return_value={"calibration": {"version": 1}}), patch.object(report, "_hamta_ml_borpris", return_value=460000), patch.object(report, "berakna_fynd", return_value=value), patch.object(report, "berakna_fyndscore", return_value=80):
+        with patch.object(report, "_annonsobservationer", return_value=[row]), patch.object(report, "_varderingar", return_value=[]), patch.object(report, "_fyndfeedback", return_value=[]), patch.object(report, "canonical_vehicle_id", side_effect=lambda x: x), patch.object(report, "model_metadata", return_value={"model_type":"random_forest","calibration": {"version": 1}}), patch.object(report, "_hamta_ml_borpris", return_value=460000), patch.object(report, "berakna_fynd", return_value=value), patch.object(report, "berakna_fyndscore", return_value=80):
             findings = report._fynd(row["tid"][:10])
         self.assertEqual(len(findings), 1)
         self.assertEqual((findings[0]["dealer"], findings[0]["plats"]), ("Testbil", "Göteborg"))

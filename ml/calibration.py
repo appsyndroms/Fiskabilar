@@ -15,6 +15,13 @@ MIN_GROUP_CARS = 30
 ERROR_QUANTILE = 0.90
 MIN_MARGIN_KR = 20000.0
 MIN_MARGIN_PCT = 0.05
+STRICT_FINDING_MODEL = "random_forest"
+
+
+def require_strict_finding_model(model_metadata):
+    model_type = model_metadata.get("model_type")
+    if model_type != STRICT_FINDING_MODEL and (model_type is not None or model_metadata.get("calibration")):
+        raise RuntimeError("Den strikta fyndkontrollen kräver Random Forest. Träna om modellen före fyndbedömningen.")
 
 
 def key(model, variant):

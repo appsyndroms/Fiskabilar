@@ -24,6 +24,7 @@ import os
 import shutil
 from datetime import datetime
 from zoneinfo import ZoneInfo
+from scoring.score import FINDING_CONTEXT_FIELDS
 
 from config import (
     HISTORIK_FIL,
@@ -325,11 +326,6 @@ def spara_annonsobservation(
             bil.get("stor_batteri")
         ),
 
-        "kallor": bil.get(
-            "kallor",
-            [],
-        ),
-
         "url": (
             bil.get("urls")
             or [
@@ -343,6 +339,7 @@ def spara_annonsobservation(
         else None,
     }
 
+    post.update({field: bil.get(field) for field in FINDING_CONTEXT_FIELDS})
     _skriv(
         post
     )

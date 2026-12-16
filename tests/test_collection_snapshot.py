@@ -8,6 +8,9 @@ from unittest.mock import patch
 
 import main as app
 from history import analysis_storage as storage
+from scoring.score import berakna_fyndscore, berakna_fyndscore_breakdown
+from ml import train_market_model
+import pandas as pd
 
 
 class CollectionSnapshotTests(unittest.TestCase):
@@ -54,3 +57,25 @@ class CollectionSnapshotTests(unittest.TestCase):
     def test_snapshot_requires_timezone(self):
         with self.assertRaises(ValueError):
             storage.spara_annonsobservation({}, observed_at=datetime(2026, 11, 21))
+
+    def test_strict_scoring_context_survives_history_and_ml_metadata(self):
+        car = {"modell": "v60", "variant": "T6 AWD", "arsmodell": 2024, "annonspris": 350000,
+               "miltal": 5000, "utrustningsniva": "Plus", "volvo_selekt": True,
+               "antal_agare": 2, "import": False, "hyrbil": False, "auktion": True,
+               "historik_observationer": 0, "historik_dagar": 0, "historik_prisfall": 0}
+        value = {"diff": 25000}
+        self.assertLess(berakna_fyndscore(car, value), 60)
+        self.assertGreaterEqual(berakna_fyndscore(dict(car, auktion=False), value), 60)
+        with tempfile.TemporaryDirectory() as directory, patch.object(storage, "HISTORIK_KATALOG", directory), patch.object(storage, "_migrera_legacy"), patch.object(storage, "resolve_vehicle_id", return_value="car"), patch.object(storage, "canonical_vehicle_id", side_effect=lambda x: x):
+            storage.spara_annonsobservation(car, observed_at=datetime.fromisoformat("2026-12-16T08:00:00+01:00"))
+            row = json.loads(next(Path(directory).glob("*.jsonl")).read_text())
+        restored = dict(row, annonspris=row["pris"])
+        self.assertEqual(berakna_fyndscore_breakdown(restored, value), berakna_fyndscore_breakdown(car, value))
+        self.assertEqual(berakna_fyndscore_breakdown(restored, value)["auktion_avdrag"], 10)
+        valuation = {"typ": "marknadsvarde", "tid": "2026-12-16T08:05:00+01:00", "vehicle_id": "car",
+                     "modell": "v60", "variant": "T6 AWD", "arsmodell": 2024, "annonspris": 350000, "miltal": 5000}
+        with patch.object(train_market_model, "canonical_vehicle_id", side_effect=lambda x: x):
+            dataset = train_market_model._deduplicera_dataset(train_market_model._bygg_dataset(pd.DataFrame([row, valuation])))
+        self.assertEqual(len(dataset), 1)
+        self.assertTrue(dataset.iloc[0]["auktion"])
+        self.assertEqual(dataset.iloc[0]["antal_agare"], 2)

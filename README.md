@@ -464,9 +464,11 @@ Ny notis tillåts först vid ytterligare prissänkning enligt
 
 ## Kalibrerade värderingar och fyndkrav
 
-Modeller väljs med tidsmässigt avskilda testdata. Därefter tränas den valda
-produktionsmodellen på hela det giltiga underlaget, inklusive de senaste
-observationerna. `metrics` i modellmetadata avser testet före denna återträning;
+Random Forest är den fasta produktionsmodellen för fyndkontrollen. Linjär
+regression utvärderas som jämförelse och kan inte automatiskt ta över enbart
+på lägre genomsnittligt MAE. Modellen utvärderas på tidsmässigt avskilda
+testdata och tränas därefter på hela det giltiga underlaget, inklusive de
+senaste observationerna. `metrics` i modellmetadata avser testet före denna återträning;
 `validation_training_rows` skiljs från produktionens `training_rows`.
 
 Positivt genomsnittligt prognosfel dras av från priserna. Korrigering och

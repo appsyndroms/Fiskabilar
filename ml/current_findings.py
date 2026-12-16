@@ -9,6 +9,7 @@ from ml.normalization import normalisera_modell, normalisera_variant
 from ml.features import build_features
 from ml.calibration import required_margin
 from ml.fynddetektor import detektera_fynd
+from scoring.score import FINDING_CONTEXT_FIELDS
 
 
 def current_observations(dataset: pd.DataFrame, as_of=None, max_age_days: int = 2) -> pd.DataFrame:
@@ -62,7 +63,7 @@ def _shared_calibrated_findings(current, predictions, calibration):
         car = {"modell": row["Model"], "variant": row["Variant"], "arsmodell": int(row["ModelYear"]),
                "miltal": float(row["Mil"]), "annonspris": float(row["Price"]),
                "vehicle_id": row["Identity"], "url": None if pd.isna(row.get("url")) else row.get("url")}
-        for field in ("utrustningsniva", "dragkrok", "varmare", "volvo_selekt", "stor_batteri"):
+        for field in FINDING_CONTEXT_FIELDS:
             value = row.get(field)
             car[field] = None if pd.isna(value) else value
         cars.append(car)

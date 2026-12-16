@@ -49,6 +49,23 @@ class SharedNotificationTests(unittest.TestCase):
         self.assertEqual(car["urls"], [car["url"]])
         self.assertEqual(self.mocks["markera_notifierad"].call_args.args[0]["vehicle_id"], "new")
 
+    def test_unapproved_model_cannot_feed_either_report_or_notifications(self):
+        with patch.object(report, "model_metadata", return_value={"model_type": "linear_regression", "calibration": {"version": 1}}), patch.object(report, "_annonsobservationer") as read:
+            with self.assertRaisesRegex(RuntimeError, "strikta fyndkontrollen"):
+                report._fynd("2026-12-16")
+            with self.assertRaisesRegex(RuntimeError, "strikta fyndkontrollen"):
+                notify.run("2026-12-16")
+        read.assert_not_called()
+        self.mocks["_skicka_kandidat"].assert_not_called()
+
+    def test_legacy_valuation_entry_point_cannot_bypass_the_strict_model(self):
+        metadata = {"model_type": "linear_regression", "calibration": {"version": 1}}
+        car = {"modell": "v60", "variant": "t6 awd", "arsmodell": 2024, "miltal": 5000}
+        with patch.object(market_value, "model_metadata", return_value=metadata), patch.object(market_value, "prediktera_borpris") as predict:
+            with self.assertRaisesRegex(RuntimeError, "strikta fyndkontrollen"):
+                market_value._hamta_ml_borpris(car)
+        predict.assert_not_called()
+
     def test_report_and_notifications_use_identical_actual_model_and_score_calculations(self):
         ads = [{"vehicle_id": f"car{i}", "tid": "2026-12-16T08:00:00+01:00", "modell": "v60",
                 "variant": "T6 AWD", "arsmodell": 2024, "miltal": 5000,
@@ -56,7 +73,7 @@ class SharedNotificationTests(unittest.TestCase):
         profile = {"version": 1, "groups": {}, "global": {"overvaluation_kr": 0, "error_margin_kr": 20000}}
         with ExitStack() as stack:
             for name, value in (("_annonsobservationer", ads), ("_varderingar", []), ("_fyndfeedback", []),
-                                ("model_metadata", {"calibration": profile}), ("_hamta_ml_borpris", 400000)):
+                                ("model_metadata", {"model_type": "random_forest", "calibration": profile}), ("_hamta_ml_borpris", 400000)):
                 stack.enter_context(patch.object(report, name, return_value=value))
             stack.enter_context(patch.object(report, "canonical_vehicle_id", side_effect=lambda x: x))
             stack.enter_context(patch.object(market_value, "_hamta_ml_borpris", return_value=400000))
@@ -91,7 +108,7 @@ class SharedNotificationTests(unittest.TestCase):
     def test_report_values_every_car_at_the_same_latest_collection_time(self):
         ads = [{"vehicle_id": str(i), "tid": f"2026-12-16T08:0{i}:00+01:00", "modell": "v60",
                 "variant": "T6 AWD", "arsmodell": 2024, "miltal": 5000, "pris": 350000} for i in range(2)]
-        with patch.object(report, "_annonsobservationer", return_value=ads), patch.object(report, "_varderingar", return_value=[]), patch.object(report, "_fyndfeedback", return_value=[]), patch.object(report, "canonical_vehicle_id", side_effect=lambda x: x), patch.object(report, "model_metadata", return_value={"calibration": {"version": 1}}), patch.object(report, "_hamta_ml_borpris", return_value=400000) as predict, patch.object(report, "berakna_fynd", return_value={"niva": None}):
+        with patch.object(report, "_annonsobservationer", return_value=ads), patch.object(report, "_varderingar", return_value=[]), patch.object(report, "_fyndfeedback", return_value=[]), patch.object(report, "canonical_vehicle_id", side_effect=lambda x: x), patch.object(report, "model_metadata", return_value={"model_type":"random_forest","calibration": {"version": 1}}), patch.object(report, "_hamta_ml_borpris", return_value=400000) as predict, patch.object(report, "berakna_fynd", return_value={"niva": None}):
             report._fynd("2026-12-16")
         self.assertEqual(predict.call_count, 2)
         self.assertTrue(all(call.args[0]["valuation_at"] == datetime.fromisoformat(ads[1]["tid"]) for call in predict.call_args_list))

@@ -36,7 +36,7 @@ from ml.model_diagnostics import (
 )
 
 from ml.current_findings import build_current_findings
-from ml.calibration import CalibratedModel, build_calibration
+from ml.calibration import CalibratedModel, build_calibration, STRICT_FINDING_MODEL
 
 from ml.fynd_export import (
     exportera_fynd,
@@ -323,9 +323,13 @@ def main(argv=None):
         rf["prediction"],
     )
 
-    # Välj modellen före fyndexporten så att webb och metadata använder samma modell.
-    winner = min(resultat.items(), key=lambda item: item[1]["metrics"]["MAE"])
-    winner_name, winner_result = winner
+    # En bättre genomsnittlig rå-MAE räcker inte för att ersätta fyndmodellen:
+    # modellbytet kan ändra prisnivåer och sänka kalibreringens felmarginaler.
+    # Behåll den strikta produktionsmodellen; övriga modeller är jämförelser.
+    if STRICT_FINDING_MODEL not in resultat:
+        raise RuntimeError("Den strikta fyndmodellen saknas; ingen alternativ modell publiceras.")
+    winner_name = STRICT_FINDING_MODEL
+    winner_result = resultat[winner_name]
     calibration = build_calibration(test, winner_result["prediction"])
     # Utvärderingsmåtten ovan kommer från den orörda tidsmässiga testdelen.
     # Produktionsmodellen får därefter även lära av de senaste observationerna.
@@ -352,7 +356,9 @@ def main(argv=None):
     metadata = {
         "model_type": winner_name,
         "features": FEATURES,
-        "metrics": winner[1]["metrics"],
+        "metrics": winner_result["metrics"],
+        "model_selection_policy": "fixed_strict_finding_model",
+        "candidate_metrics": {name: result["metrics"] for name, result in resultat.items()},
         "trained_at": datetime.now(
             timezone.utc
         ).isoformat(),

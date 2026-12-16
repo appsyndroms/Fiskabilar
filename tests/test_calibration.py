@@ -90,12 +90,12 @@ class CalibrationTests(unittest.TestCase):
     def test_report_revalues_with_current_model_instead_of_old_high_score(self):
         ad={"vehicle_id":"car","tid":"2026-11-17T12:00:00+01:00","modell":"v60","variant":"T6 AWD","pris":400000,"miltal":5000,"arsmodell":2024}
         old={"vehicle_id":"car","tid":ad["tid"],"annonspris":400000,"miltal":5000,"fyndscore":95,"diff":80000,"marknadsvarde":480000}
-        with patch.object(report,"_annonsobservationer",return_value=[ad]), patch.object(report,"_varderingar",return_value=[old]), patch.object(report,"_fyndfeedback",return_value=[]), patch.object(report,"canonical_vehicle_id",side_effect=lambda x:x), patch.object(report,"model_metadata",return_value={"calibration":{"version":1}}), patch.object(report,"_hamta_ml_borpris",return_value=420000), patch.object(report,"berakna_fynd",return_value={"niva":None}):
+        with patch.object(report,"_annonsobservationer",return_value=[ad]), patch.object(report,"_varderingar",return_value=[old]), patch.object(report,"_fyndfeedback",return_value=[]), patch.object(report,"canonical_vehicle_id",side_effect=lambda x:x), patch.object(report,"model_metadata",return_value={"model_type":"random_forest","calibration":{"version":1}}), patch.object(report,"_hamta_ml_borpris",return_value=420000), patch.object(report,"berakna_fynd",return_value={"niva":None}):
             self.assertEqual(report._fynd("2026-11-17"),[])
 
     def test_calibrated_valuation_uses_exact_mileage_not_legacy_grid(self):
         car={"modell":"v60","variant":"T6 AWD","arsmodell":2024,"miltal":4321}
-        with patch.object(market_value,"model_metadata",return_value={"calibration":{"version":1}}), patch.object(market_value,"prediktera_borpris",return_value=412345) as predict, patch.object(market_value,"ML_PRISER",[{}]):
+        with patch.object(market_value,"model_metadata",return_value={"model_type":"random_forest","calibration":{"version":1}}), patch.object(market_value,"prediktera_borpris",return_value=412345) as predict, patch.object(market_value,"ML_PRISER",[{}]):
             self.assertEqual(market_value._hamta_ml_borpris(car),412345)
             self.assertEqual(predict.call_args.args[1],4321)
 
@@ -113,7 +113,7 @@ class CalibrationTests(unittest.TestCase):
     def test_report_can_find_new_candidate_without_old_saved_valuation(self):
         ad={"vehicle_id":"new","tid":"2026-11-17T12:00:00+01:00","modell":"v60","variant":"T6 AWD","pris":400000,"miltal":5000,"arsmodell":2024}
         value={"niva":"FYND","marknadsvarde":460000,"diff":60000,"fyndmarginal_kr":50000}
-        with patch.object(report,"_annonsobservationer",return_value=[ad]), patch.object(report,"_varderingar",return_value=[]), patch.object(report,"_fyndfeedback",return_value=[]), patch.object(report,"canonical_vehicle_id",side_effect=lambda x:x), patch.object(report,"model_metadata",return_value={"calibration":{"version":1}}), patch.object(report,"_hamta_ml_borpris",return_value=460000), patch.object(report,"berakna_fynd",return_value=value), patch.object(report,"berakna_fyndscore",return_value=80):
+        with patch.object(report,"_annonsobservationer",return_value=[ad]), patch.object(report,"_varderingar",return_value=[]), patch.object(report,"_fyndfeedback",return_value=[]), patch.object(report,"canonical_vehicle_id",side_effect=lambda x:x), patch.object(report,"model_metadata",return_value={"model_type":"random_forest","calibration":{"version":1}}), patch.object(report,"_hamta_ml_borpris",return_value=460000), patch.object(report,"berakna_fynd",return_value=value), patch.object(report,"berakna_fyndscore",return_value=80):
             self.assertEqual(len(report._fynd("2026-11-17")),1)
 
     def test_extreme_model_prediction_is_capped_by_independent_comparables(self):
@@ -137,7 +137,7 @@ class CalibrationTests(unittest.TestCase):
         profile=calibration.build_calibration(data,np.full(8,400000))
         profile["global"].update(overvaluation_kr=0,error_margin_kr=20000)
         ads=[{"vehicle_id":r["Identity"],"tid":r["Tid"].isoformat(),"modell":r["Model"],"variant":r["Variant"],"pris":r["Price"],"miltal":r["Mil"],"arsmodell":r["ModelYear"],"url":r["url"]} for r in data.to_dict("records")]
-        with patch.object(calibration,"metadata",return_value={"calibration":profile}), patch.object(report,"model_metadata",return_value={"calibration":profile}), patch.object(report,"_hamta_ml_borpris",return_value=400000), patch.object(market_value,"_hamta_ml_borpris",return_value=400000), patch.object(market_value,"berakna_marknadsvarde",return_value=400000), patch.object(report,"_annonsobservationer",return_value=ads), patch.object(report,"_varderingar",return_value=[]), patch.object(report,"_fyndfeedback",return_value=[]), patch.object(report,"canonical_vehicle_id",side_effect=lambda x:x):
+        with patch.object(calibration,"metadata",return_value={"model_type":"random_forest","calibration":profile}), patch.object(report,"model_metadata",return_value={"model_type":"random_forest","calibration":profile}), patch.object(report,"_hamta_ml_borpris",return_value=400000), patch.object(market_value,"_hamta_ml_borpris",return_value=400000), patch.object(market_value,"berakna_marknadsvarde",return_value=400000), patch.object(report,"_annonsobservationer",return_value=ads), patch.object(report,"_varderingar",return_value=[]), patch.object(report,"_fyndfeedback",return_value=[]), patch.object(report,"canonical_vehicle_id",side_effect=lambda x:x):
             web=_shared_calibrated_findings(data,np.full(8,400000),profile)
             daily=report._fynd("2026-11-01")
         self.assertEqual(len(daily),1)

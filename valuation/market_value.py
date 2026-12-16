@@ -49,7 +49,7 @@ from history.identity import canonical_vehicle_id
 from statistics import median
 from app_logging.logger import info
 from config import ML_PRISER, MAX_MIL
-from ml.calibration import required_margin, metadata as model_metadata
+from ml.calibration import required_margin, metadata as model_metadata, require_strict_finding_model
 from ml.predict_market_value import prediktera_borpris
 # =========================================================
 # ML-VÄRDERING
@@ -105,6 +105,7 @@ def _hamta_ml_borpris(
     ):
         return None
     if model_metadata().get("calibration"):
+        require_strict_finding_model(model_metadata())
         # Använd bilens faktiska miltal, inte närmaste gamla rutnätsrad.
         options = {"as_of": bil["valuation_at"]} if bil.get("valuation_at") else {}
         prediction = prediktera_borpris(modell, miltal, arsmodell, variant, **options)

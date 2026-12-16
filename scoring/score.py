@@ -3,6 +3,14 @@
 from config import BILAR
 from notifications.sales_location import sales_location
 
+# Dessa beslutsunderlag måste följa med annonsen till historik, rapport och
+# ML-export så att till exempel auktionsavdrag inte tappas på vägen.
+FINDING_CONTEXT_FIELDS = (
+    "utrustningsniva", "dragkrok", "varmare", "volvo_selekt", "stor_batteri",
+    "antal_agare", "hyrbil", "import", "auktion",
+    "historik_observationer", "historik_dagar", "historik_prisfall",
+)
+
 
 _VISNINGSNAMN = {
     (b["marke_slug"], b["modell_slug"]): (

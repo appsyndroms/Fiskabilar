@@ -74,7 +74,7 @@ class ReviewLogicTests(unittest.TestCase):
         current = current_observations(pd.DataFrame(rows), as_of="2026-10-15T12:00:00Z")
         self.assertEqual(sorted(current["Mil"].tolist()), [1000, 12000])
 
-    def test_export_uses_the_winning_model_instead_of_always_random_forest(self):
+    def test_lower_raw_mae_cannot_automatically_replace_the_strict_finding_model(self):
         data = pd.DataFrame([observation(str(i), 400000, pd.Timestamp("2026-10-01", tz="UTC") + pd.Timedelta(hours=i)) for i in range(60)])
         linear, forest = MagicMock(), MagicMock()
         for model in (linear, forest):
@@ -95,10 +95,14 @@ class ReviewLogicTests(unittest.TestCase):
             stack.enter_context(patch.object(analyze_model.joblib, "dump"))
             analyze_model.main(["--debug"])
             exported = replacements["build_current_findings"].call_args.args[1]
-            self.assertIs(exported.estimator, linear)
-            self.assertEqual(len(linear.fit.call_args.args[0]), len(data))
+            self.assertIs(exported.estimator, forest)
+            self.assertEqual(len(forest.fit.call_args.args[0]), len(data))
             self.assertEqual(json.loads((Path(tmp) / "model.json").read_text())["training_rows"], len(data))
-            self.assertEqual(json.loads((Path(tmp) / "model.json").read_text())["model_type"], "linear_regression")
+            metadata = json.loads((Path(tmp) / "model.json").read_text())
+            self.assertEqual(metadata["model_type"], "random_forest")
+            self.assertEqual(metadata["metrics"]["MAE"], 10)
+            self.assertEqual(metadata["candidate_metrics"]["linear_regression"]["MAE"], 1)
+            self.assertEqual(metadata["model_selection_policy"], "fixed_strict_finding_model")
 
     def test_identity_aliases_do_not_become_independent_ml_cars(self):
         with patch.object(train_market_model, "canonical_vehicle_id", return_value="vehicle:new"):
