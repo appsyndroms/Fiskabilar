@@ -20554,7 +20554,14 @@
     "source:bytbil:19544732": "vehicle:00005156",
     "url:https://www.bytbil.com/skane-lan/personbil-v90-t6-plus-dark-nordic-edition-dragkrok-lader-1791-19544732": "vehicle:00005156",
     "fp:914ec6ee1b62d284": "vehicle:00005156",
-    "fp:46d333e2deca7602": "vehicle:00004132"
+    "fp:46d333e2deca7602": "vehicle:00004132",
+    "reg:XRB13U": "vehicle:00005157",
+    "source:bilweb:510704": "vehicle:00005157",
+    "url:https://bilweb.se/stockholms-lan/volvo-v60-t6-plus-dark-nordic-ed-drag-h-k-360-kamera-2026-kombi-510704": "vehicle:00005157",
+    "fp:774086860d371a88": "vehicle:00005157",
+    "url:https://www.wayke.se/objekt/53238862-ef87-4a97-97a0-02ee04ad7028": "vehicle:00005158",
+    "fp:a06d941e3503f5c3": "vehicle:00005158",
+    "fp:f52a4465940d39ef": "vehicle:00004262"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -113434,6 +113441,42 @@
       "resolution": {
         "matchningstyp": "source_id",
         "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005157": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": "XRB13U",
+        "vin": null
+      },
+      "last_seen": "510704",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005158": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/53238862-ef87-4a97-97a0-02ee04ad7028",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
         "matched_existing": true,
         "konflikt": false
       }
