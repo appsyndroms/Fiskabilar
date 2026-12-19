@@ -20537,7 +20537,12 @@
     "fp:79a6963b205f20c7": "vehicle:00005154",
     "fp:4a207be91ca42f4c": "vehicle:00001421",
     "fp:19956163280b5ee0": "vehicle:00004736",
-    "fp:9375490fb6bff002": "vehicle:00003792"
+    "fp:9375490fb6bff002": "vehicle:00003792",
+    "source:bytbil:19600041": "vehicle:00005155",
+    "url:https://www.bytbil.com/stockholms-lan/personbil-v60-t6-plus-dark-nordic-ed-drag-h-k-360-kamera-1931-19600041": "vehicle:00005155",
+    "fp:cfab640252c76400": "vehicle:00005155",
+    "fp:6a27c62c94e28ebe": "vehicle:00005118",
+    "fp:ba3a49db635c64bb": "vehicle:00004041"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -113381,6 +113386,24 @@
       "resolution": {
         "matchningstyp": "regnr",
         "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005155": {
+      "created": true,
+      "metadata": {
+        "modell": "V60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19600041",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
         "matched_existing": true,
         "konflikt": false
       }
