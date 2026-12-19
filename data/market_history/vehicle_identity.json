@@ -20542,7 +20542,19 @@
     "url:https://www.bytbil.com/stockholms-lan/personbil-v60-t6-plus-dark-nordic-ed-drag-h-k-360-kamera-1931-19600041": "vehicle:00005155",
     "fp:cfab640252c76400": "vehicle:00005155",
     "fp:6a27c62c94e28ebe": "vehicle:00005118",
-    "fp:ba3a49db635c64bb": "vehicle:00004041"
+    "fp:ba3a49db635c64bb": "vehicle:00004041",
+    "fp:ec1b8c44a3a4d84a": "vehicle:00005101",
+    "fp:28a3731f241f4b1a": "vehicle:00002170",
+    "fp:7a90f6eeda8a62c6": "vehicle:00003848",
+    "fp:9190a8242d80ab9e": "vehicle:00002604",
+    "fp:7c665d561de32d6c": "vehicle:00004897",
+    "fp:74b99fbcbac073a5": "vehicle:00005119",
+    "fp:c2b23ef9a57ec7a4": "vehicle:00004518",
+    "fp:c03affd71549621d": "vehicle:00005134",
+    "source:bytbil:19544732": "vehicle:00005156",
+    "url:https://www.bytbil.com/skane-lan/personbil-v90-t6-plus-dark-nordic-edition-dragkrok-lader-1791-19544732": "vehicle:00005156",
+    "fp:914ec6ee1b62d284": "vehicle:00005156",
+    "fp:46d333e2deca7602": "vehicle:00004132"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -113400,6 +113412,24 @@
         "vin": null
       },
       "last_seen": "19600041",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005156": {
+      "created": true,
+      "metadata": {
+        "modell": "V90",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19544732",
       "identifier_strength": "source_id",
       "resolution": {
         "matchningstyp": "source_id",
