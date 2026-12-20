@@ -20569,7 +20569,24 @@
     "fp:34b24e11d31ff373": "vehicle:00004810",
     "source:bytbil:19600190": "vehicle:00005160",
     "url:https://www.bytbil.com/gavleborgs-lan/personbil-v60-recharge-t6-awd-geartronic-core-edition-drag-3-95-5755-19600190": "vehicle:00005160",
-    "fp:87a793f098be30cb": "vehicle:00005160"
+    "fp:87a793f098be30cb": "vehicle:00005160",
+    "fp:7b3b68dd5c08503b": "vehicle:00004134",
+    "reg:MEM22F": "vehicle:00005161",
+    "source:bilweb:510745": "vehicle:00005161",
+    "url:https://bilweb.se/gavleborgs-lan/volvo-v60-recharge-t6-awd-geartronic-core-edition-drag-3-95-2024-kombi-510745": "vehicle:00005161",
+    "fp:2b08953e8f3dae40": "vehicle:00005161",
+    "fp:efa240cf9dbd53ad": "vehicle:00005065",
+    "fp:24e393cb4690f888": "vehicle:00005007",
+    "reg:AMH55J": "vehicle:00005162",
+    "source:bilweb:510748": "vehicle:00005162",
+    "url:https://bilweb.se/kronobergs-lan/volvo-v60-t6-plus-dark-nordic-edt-2026-kombi-510748": "vehicle:00005162",
+    "fp:e4ad9075e2144039": "vehicle:00005162",
+    "url:https://www.wayke.se/objekt/31092a45-5746-4d4c-8af3-8b6f38f31fa4": "vehicle:00005163",
+    "fp:a41b94bdcc814f27": "vehicle:00005163",
+    "fp:22a1849a92daf550": "vehicle:00002627",
+    "fp:0d4152880bd20970": "vehicle:00002593",
+    "fp:3d0895f709b958a8": "vehicle:00005051",
+    "fp:0123de4399cd439e": "vehicle:00005056"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -113521,6 +113538,60 @@
       "resolution": {
         "matchningstyp": "source_id",
         "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005161": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": "MEM22F",
+        "vin": null
+      },
+      "last_seen": "510745",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005162": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": "AMH55J",
+        "vin": null
+      },
+      "last_seen": "510748",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005163": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/31092a45-5746-4d4c-8af3-8b6f38f31fa4",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
         "matched_existing": true,
         "konflikt": false
       }
