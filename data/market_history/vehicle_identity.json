@@ -20586,7 +20586,25 @@
     "fp:22a1849a92daf550": "vehicle:00002627",
     "fp:0d4152880bd20970": "vehicle:00002593",
     "fp:3d0895f709b958a8": "vehicle:00005051",
-    "fp:0123de4399cd439e": "vehicle:00005056"
+    "fp:0123de4399cd439e": "vehicle:00005056",
+    "fp:f881c0ef8f621069": "vehicle:00004946",
+    "fp:bbc49a7175bc9788": "vehicle:00004904",
+    "reg:RBU57B": "vehicle:00005164",
+    "source:bilweb:510824": "vehicle:00005164",
+    "url:https://bilweb.se/stockholms-lan/volvo-v60-t6-plus-dark-edition-2025-kombi-510824": "vehicle:00005164",
+    "fp:9ccba89a3e3b71e2": "vehicle:00005164",
+    "fp:d43d135829a9a6eb": "vehicle:00004891",
+    "fp:8e72f68230715f88": "vehicle:00004836",
+    "reg:TOR04Y": "vehicle:00005165",
+    "source:bilweb:510825": "vehicle:00005165",
+    "url:https://bilweb.se/stockholms-lan/volvo-v60-t6-plus-dark-nordic-edition-2026-kombi-510825": "vehicle:00005165",
+    "fp:9166ba04200e3f93": "vehicle:00005165",
+    "url:https://www.wayke.se/objekt/e8d1595a-ccd6-4c12-9ad0-df58481bcc90": "vehicle:00005166",
+    "fp:38973cee210bd285": "vehicle:00005166",
+    "fp:cfa5202fb2f736c9": "vehicle:00002601",
+    "fp:47a715ce96464d56": "vehicle:00000071",
+    "fp:f83a2959352b25c6": "vehicle:00004880",
+    "fp:dddeca062d4a3290": "vehicle:00004581"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -113588,6 +113606,60 @@
         "vin": null
       },
       "last_seen": "https://www.wayke.se/objekt/31092a45-5746-4d4c-8af3-8b6f38f31fa4",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005164": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2025,
+        "regnr": "RBU57B",
+        "vin": null
+      },
+      "last_seen": "510824",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005165": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": "TOR04Y",
+        "vin": null
+      },
+      "last_seen": "510825",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005166": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/e8d1595a-ccd6-4c12-9ad0-df58481bcc90",
       "identifier_strength": "url",
       "resolution": {
         "matchningstyp": "url",
