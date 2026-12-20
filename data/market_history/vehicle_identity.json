@@ -20561,7 +20561,15 @@
     "fp:774086860d371a88": "vehicle:00005157",
     "url:https://www.wayke.se/objekt/53238862-ef87-4a97-97a0-02ee04ad7028": "vehicle:00005158",
     "fp:a06d941e3503f5c3": "vehicle:00005158",
-    "fp:f52a4465940d39ef": "vehicle:00004262"
+    "fp:f52a4465940d39ef": "vehicle:00004262",
+    "fp:19af413d5671fa57": "vehicle:00004834",
+    "source:bytbil:19600184": "vehicle:00005159",
+    "url:https://www.bytbil.com/kronobergs-lan/personbil-v60-t6-plus-dark-nordic-edt-1167-19600184": "vehicle:00005159",
+    "fp:5dbcccf63d907b58": "vehicle:00005159",
+    "fp:34b24e11d31ff373": "vehicle:00004810",
+    "source:bytbil:19600190": "vehicle:00005160",
+    "url:https://www.bytbil.com/gavleborgs-lan/personbil-v60-recharge-t6-awd-geartronic-core-edition-drag-3-95-5755-19600190": "vehicle:00005160",
+    "fp:87a793f098be30cb": "vehicle:00005160"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -113477,6 +113485,42 @@
       "resolution": {
         "matchningstyp": "url",
         "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005159": {
+      "created": true,
+      "metadata": {
+        "modell": "V60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19600184",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005160": {
+      "created": true,
+      "metadata": {
+        "modell": "V60",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19600190",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
         "matched_existing": true,
         "konflikt": false
       }
