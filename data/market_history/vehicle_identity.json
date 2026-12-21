@@ -20770,7 +20770,9 @@
     "fp:c61034cd66dfeb2d": "vehicle:00005194",
     "source:bytbil:19601419": "vehicle:00005195",
     "url:https://www.bytbil.com/sodermanlands-lan/personbil-330e-xdrive-touring-m-sport-euro-6-kupevarmare-drag-1159-19601419": "vehicle:00005195",
-    "fp:06d64f8aecea39a2": "vehicle:00005195"
+    "fp:06d64f8aecea39a2": "vehicle:00005195",
+    "url:https://www.wayke.se/objekt/c0ab0f26-b525-4cac-9107-5c647d7f5290": "vehicle:00005196",
+    "fp:0e143ff560590b91": "vehicle:00005196"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -114352,6 +114354,24 @@
       "resolution": {
         "matchningstyp": "source_id",
         "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005196": {
+      "created": true,
+      "metadata": {
+        "modell": "v90",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/c0ab0f26-b525-4cac-9107-5c647d7f5290",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
         "matched_existing": true,
         "konflikt": false
       }
