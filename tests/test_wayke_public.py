@@ -71,6 +71,27 @@ class PublicWaykeTests(unittest.TestCase):
                 with self.assertRaises(SourceFetchError):
                     api.hamta_annonskort(BILAR[0], 2023)
 
+    def test_origin_timeout_retries_the_same_page_once(self):
+        timeout = requests.Response()
+        timeout.status_code = 522
+        ok = requests.Response()
+        ok.status_code = 200
+        ok.headers["Content-Type"] = "application/json"
+        result = {"found": 25, "hits": [self.hit], "page": 2, "perPage": 24}
+        ok._content = json.dumps({"data": {"search": {"ads": result}}}).encode()
+        with patch.object(api.requests, "post", side_effect=[timeout, ok]) as post, patch.object(api.time, "sleep") as sleep:
+            self.assertEqual(api.fetch_page(BILAR[0], 2023, 2), result)
+            self.assertEqual(post.call_count, 2)
+            self.assertEqual(post.call_args_list[0], post.call_args_list[1])
+            sleep.assert_called_once_with(15)
+
+        with patch.object(api.requests, "post", return_value=timeout) as post, patch.object(api.time, "sleep") as sleep:
+            with self.assertRaises(requests.HTTPError) as error:
+                api.fetch_page(BILAR[0], 2023, 2)
+            self.assertEqual(error.exception.response.status_code, 522)
+            self.assertEqual(post.call_count, 2)
+            sleep.assert_called_once_with(15)
+
     def test_stale_search_index_is_filtered_using_actual_vehicle_fields(self):
         for mutate in (lambda h: h["iteration"]["item"]["modelYear"].update(intValue=2024),
                        lambda h: h["iteration"]["item"]["modelSeries"].update(stringValue="V90")):

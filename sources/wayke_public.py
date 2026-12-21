@@ -27,6 +27,7 @@ MAX_PAGES = 100
 DELAY_SECONDS = 3
 MAX_SEARCH_ATTEMPTS = 3
 RETRY_DELAY_SECONDS = 5
+ORIGIN_TIMEOUT_RETRY_DELAY_SECONDS = 15
 
 
 class SearchResultsChanged(SourceFetchError):
@@ -45,10 +46,16 @@ def variables(config, year, page):
 
 
 def fetch_page(config, year, page):
-    response = requests.post(URL, headers=HEADERS, timeout=25, json={
+    payload = {
         "documentId": f"wayke-web-ui~{VERSION}~{DOCUMENT_HASH}",
         "operationName": "SearchAdsV2", "variables": variables(config, year, page),
-    })
+    }
+    response = requests.post(URL, headers=HEADERS, timeout=25, json=payload)
+    if response.status_code == 522:
+        info(f"[wayke API] {config['modell_visning']} {year}, sida {page}: HTTP 522. "
+             f"Nytt försök om {ORIGIN_TIMEOUT_RETRY_DELAY_SECONDS} sekunder.")
+        time.sleep(ORIGIN_TIMEOUT_RETRY_DELAY_SECONDS)
+        response = requests.post(URL, headers=HEADERS, timeout=25, json=payload)
     response.raise_for_status()
     if "json" not in response.headers.get("Content-Type", "").lower():
         raise SourceFetchError("Wayke API: svarade med annat än JSON.")
