@@ -20605,7 +20605,26 @@
     "fp:47a715ce96464d56": "vehicle:00000071",
     "fp:f83a2959352b25c6": "vehicle:00004880",
     "fp:dddeca062d4a3290": "vehicle:00004581",
-    "fp:0b0e8b1a860d724f": "vehicle:00002407"
+    "fp:0b0e8b1a860d724f": "vehicle:00002407",
+    "source:bytbil:19600491": "vehicle:00005167",
+    "url:https://www.bytbil.com/stockholms-lan/personbil-v60-recharge-t6-plus-dark-drag-1-99-ranta-2946-19600491": "vehicle:00005167",
+    "fp:6de231b50f739936": "vehicle:00005167",
+    "fp:c8092f5c59f348a1": "vehicle:00002350",
+    "fp:05fcdbb452625ef4": "vehicle:00002379",
+    "fp:a5ad629f24f08196": "vehicle:00003254",
+    "fp:7ec0ce07c83f9f64": "vehicle:00002401",
+    "fp:a70216e950850930": "vehicle:00002513",
+    "fp:2d54b21b16382d5a": "vehicle:00005157",
+    "fp:6225872a2ffffde1": "vehicle:00005052",
+    "source:bytbil:19584464": "vehicle:00005168",
+    "url:https://www.bytbil.com/skane-lan/personbil-330e-touring-m-sport-drag-rattvarme-park-assist-2229-19584464": "vehicle:00005168",
+    "fp:37769d6bd97fbf2b": "vehicle:00005168",
+    "source:bytbil:19584472": "vehicle:00005169",
+    "url:https://www.bytbil.com/skane-lan/personbil-330e-xdrive-touring-m-sport-hifi-drag-rattvarme-2229-19584472": "vehicle:00005169",
+    "fp:82841a00c7c6fae7": "vehicle:00005169",
+    "source:bytbil:19584476": "vehicle:00005170",
+    "url:https://www.bytbil.com/skane-lan/personbil-330e-xdrive-touring-m-sport-drag-hifi-rattvarme-park-assist-2229-19584476": "vehicle:00005170",
+    "fp:54d32bb4f29b0f22": "vehicle:00005170"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -113665,6 +113684,78 @@
       "resolution": {
         "matchningstyp": "url",
         "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005167": {
+      "created": true,
+      "metadata": {
+        "modell": "V60",
+        "variant": "T6 AWD",
+        "arsmodell": 2023,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19600491",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005168": {
+      "created": true,
+      "metadata": {
+        "modell": "330e xDrive Touring",
+        "variant": "330e xDrive Touring",
+        "arsmodell": 2025,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19584464",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005169": {
+      "created": true,
+      "metadata": {
+        "modell": "330e xDrive Touring",
+        "variant": "330e xDrive Touring",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19584472",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005170": {
+      "created": true,
+      "metadata": {
+        "modell": "330e xDrive Touring",
+        "variant": "330e xDrive Touring",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19584476",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
         "matched_existing": true,
         "konflikt": false
       }
