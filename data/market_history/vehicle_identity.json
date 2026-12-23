@@ -20904,7 +20904,9 @@
     "reg:YEC43R": "vehicle:00005220",
     "source:bilweb:513157": "vehicle:00005220",
     "url:https://bilweb.se/jonkopings-lan/bmw-330-e-xdrive-touring-2-95-m-sport-active-edt-drag-kamer-2025-kombi-513157": "vehicle:00005220",
-    "fp:23e4e41777d0a880": "vehicle:00005220"
+    "fp:23e4e41777d0a880": "vehicle:00005220",
+    "fp:0ad10a14703b0515": "vehicle:00004904",
+    "fp:e500608778a786c5": "vehicle:00005011"
   },
   "vehicles": {
     "vehicle:00000001": {
