@@ -17807,7 +17807,7 @@
     "url:https://bilweb.se/kronobergs-lan/volvo-v60-t6-awd-plus-dark-nordic-edt-360-kamera-drag-2025-kombi-478167": "vehicle:00004297",
     "url:https://bilweb.se/kronobergs-lan/volvo-v60-t6-awd-plus-dark-nordic-edt-360-kamera-drag-2025-kombi-476435": "vehicle:00004254",
     "fp:ad8d6402835a6334": "vehicle:00004174",
-    "fp:3c7e0d79c9b4f025": "vehicle:00004287",
+    "fp:3c7e0d79c9b4f025": "vehicle:00004394",
     "fp:638be3d151f7bf48": "vehicle:00003594",
     "fp:c2537890fc9c8a98": "vehicle:00000774",
     "fp:d5423f2be02cc774": "vehicle:00002529",
@@ -21064,7 +21064,10 @@
     "fp:7b0ec42c4a20777d": "vehicle:00005255",
     "url:https://bilweb.se/jonkopings-lan/bmw-330-e-xdrive-touring-1-95-m-sport-active-edt-drag-kamer-2025-kombi-513157": "vehicle:00005220",
     "url:https://www.wayke.se/objekt/01a241bd-8210-73ca-9935-d68219d78547": "vehicle:00005256",
-    "fp:e0a051968613d6f7": "vehicle:00005256"
+    "fp:e0a051968613d6f7": "vehicle:00005256",
+    "fp:a093caf78cef978f": "vehicle:00004922",
+    "url:https://www.wayke.se/objekt/1fb778ac-45a1-40ce-a9cf-d42826cf6f9f": "vehicle:00003345",
+    "fp:2cb01659e804f740": "vehicle:00005148"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -81311,7 +81314,7 @@
         "regnr": null,
         "vin": null
       },
-      "last_seen": "https://www.wayke.se/objekt/99299cce-166e-472d-aa53-0ffa4844d3e0",
+      "last_seen": "https://www.wayke.se/objekt/1fb778ac-45a1-40ce-a9cf-d42826cf6f9f",
       "identifier_strength": "url",
       "resolution": {
         "matchningstyp": "url",
@@ -100221,7 +100224,10 @@
         "identifier_strength": "regnr",
         "matched_existing": true,
         "konflikt": false
-      }
+      },
+      "aliases": [
+        "vehicle:00004287"
+      ]
     },
     "vehicle:00004395": {
       "created": true,
@@ -115773,6 +115779,7 @@
     "vehicle:00002536": "vehicle:00005015",
     "vehicle:00002537": "vehicle:00003383",
     "vehicle:00004060": "vehicle:00005014",
-    "vehicle:00004710": "vehicle:00004648"
+    "vehicle:00004710": "vehicle:00004648",
+    "vehicle:00004287": "vehicle:00004394"
   }
 }
