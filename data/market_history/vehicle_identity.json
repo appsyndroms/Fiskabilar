@@ -21068,7 +21068,26 @@
     "fp:a093caf78cef978f": "vehicle:00004922",
     "url:https://www.wayke.se/objekt/1fb778ac-45a1-40ce-a9cf-d42826cf6f9f": "vehicle:00003345",
     "fp:2cb01659e804f740": "vehicle:00005148",
-    "fp:91aa5c2a1e4b29cc": "vehicle:00005227"
+    "fp:91aa5c2a1e4b29cc": "vehicle:00005227",
+    "source:bytbil:19483953": "vehicle:00005257",
+    "url:https://www.bytbil.com/kronobergs-lan/personbil-v60-recharge-t6-awd-ultimate-dark-360-kamera-glastak-1167-19483953": "vehicle:00005257",
+    "fp:0bdad629ca3e4415": "vehicle:00005257",
+    "source:bytbil:19451944": "vehicle:00005258",
+    "url:https://www.bytbil.com/kalmar-lan/personbil-v60-t6-awd-plus-dark-nordic-edt-360-kamera-drag-1411-19451944": "vehicle:00005258",
+    "fp:9cffbeca38084b55": "vehicle:00005258",
+    "source:bytbil:19442614": "vehicle:00005259",
+    "url:https://www.bytbil.com/kronobergs-lan/personbil-v60-t6-awd-ultra-dark-drag-glastak-1167-19442614": "vehicle:00005259",
+    "fp:a410ae8407f1f0e6": "vehicle:00005259",
+    "source:bytbil:19453088": "vehicle:00005260",
+    "url:https://www.bytbil.com/kalmar-lan/personbil-v60-t6-awd-plus-dark-nordic-edt-teknikpkt-drag-1411-19453088": "vehicle:00005260",
+    "fp:a00ed99996fb0309": "vehicle:00005260",
+    "url:https://www.bytbil.com/kalmar-lan/personbil-v60-t6-awd-plus-dark-nordic-edt-teknikpkt-1411-19451971": "vehicle:00002052",
+    "fp:d73f07d32a708def": "vehicle:00002052",
+    "url:https://www.bytbil.com/kalmar-lan/personbil-v90-recharge-t6-awd-ultima-dark-dragkrok-1411-19453204": "vehicle:00002074",
+    "fp:ad3765da73cbf44d": "vehicle:00002074",
+    "fp:1e0cbc84a39dda12": "vehicle:00001949",
+    "url:https://www.bytbil.com/kronobergs-lan/personbil-v90-t6-awd-ultra-bright-drag-glastak-1167-19442617": "vehicle:00001898",
+    "fp:10e46b40d810ff39": "vehicle:00001898"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -115751,6 +115770,78 @@
       "resolution": {
         "matchningstyp": "url",
         "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005257": {
+      "created": true,
+      "metadata": {
+        "modell": "V60",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19483953",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005258": {
+      "created": true,
+      "metadata": {
+        "modell": "V60",
+        "variant": "T6 AWD",
+        "arsmodell": 2025,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19451944",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005259": {
+      "created": true,
+      "metadata": {
+        "modell": "V60",
+        "variant": "T6 AWD",
+        "arsmodell": 2025,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19442614",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005260": {
+      "created": true,
+      "metadata": {
+        "modell": "V60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19453088",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
         "matched_existing": true,
         "konflikt": false
       }
