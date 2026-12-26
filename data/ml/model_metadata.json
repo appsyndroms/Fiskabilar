@@ -14,78 +14,78 @@
     "ObservationMonth"
   ],
   "metrics": {
-    "MAE": 20923.743508195068,
-    "RMSE": 45157.96641247012,
-    "R2": 0.39042783890705013,
-    "Bias": 3922.8327087823254,
-    "MAPE": 5.02725769237461
+    "MAE": 21089.61897748451,
+    "RMSE": 49044.4372996788,
+    "R2": 0.2819173786321265,
+    "Bias": 4192.22989285575,
+    "MAPE": 5.075481770274057
   },
   "model_selection_policy": "fixed_strict_finding_model",
   "candidate_metrics": {
     "linear_regression": {
-      "MAE": 28739.606531954825,
-      "RMSE": 38698.857358309484,
-      "R2": 0.552335499658708,
-      "Bias": -18069.109702450583,
-      "MAPE": 6.701015926546475
+      "MAE": 28780.719399760703,
+      "RMSE": 38738.98256233116,
+      "R2": 0.5519862691528131,
+      "Bias": -18136.016001672506,
+      "MAPE": 6.710376043789276
     },
     "random_forest": {
-      "MAE": 20923.743508195068,
-      "RMSE": 45157.96641247012,
-      "R2": 0.39042783890705013,
-      "Bias": 3922.8327087823254,
-      "MAPE": 5.02725769237461
+      "MAE": 21089.61897748451,
+      "RMSE": 49044.4372996788,
+      "R2": 0.2819173786321265,
+      "Bias": 4192.22989285575,
+      "MAPE": 5.075481770274057
     }
   },
-  "trained_at": "2026-12-26T17:04:27.244435+00:00",
-  "observations": 9177,
-  "training_rows": 9177,
+  "trained_at": "2026-12-26T20:49:09.438715+00:00",
+  "observations": 9179,
+  "training_rows": 9179,
   "validation_training_rows": 7328,
-  "training_latest": "2026-12-26 17:01:38+00:00",
+  "training_latest": "2026-12-26 20:44:19+00:00",
   "calibration": {
     "version": 1,
     "quantile": 0.9,
     "min_group_cars": 30,
     "global": {
-      "cars": 1434,
-      "overvaluation_kr": 5458.5474233202285,
-      "error_margin_kr": 28613.942375291153,
-      "raw_bias_kr": 5458.5474233202285,
-      "raw_mae_kr": 21850.474247684808
+      "cars": 1436,
+      "overvaluation_kr": 5827.532852885436,
+      "error_margin_kr": 28069.72720663854,
+      "raw_bias_kr": 5827.532852885436,
+      "raw_mae_kr": 22054.311916630133
     },
     "groups": {
       "330e xdrive touring | 330e xdrive touring": {
         "cars": 186,
-        "overvaluation_kr": 12045.010972246184,
-        "error_margin_kr": 36774.87847445302,
-        "raw_bias_kr": 12045.010972246184,
-        "raw_mae_kr": 37254.594781207205
+        "overvaluation_kr": 12365.912343088972,
+        "error_margin_kr": 34131.32991881613,
+        "raw_bias_kr": 12365.912343088972,
+        "raw_mae_kr": 37882.51830082102
       },
       "530e xdrive touring | 530e xdrive touring": {
         "cars": 43,
-        "overvaluation_kr": 6675.556440750794,
-        "error_margin_kr": 39536.5200586109,
-        "raw_bias_kr": 6675.556440750794,
-        "raw_mae_kr": 27921.820526929463
+        "overvaluation_kr": 7102.362577099908,
+        "error_margin_kr": 38069.842284011254,
+        "raw_bias_kr": 7102.362577099908,
+        "raw_mae_kr": 27927.62808559012
       },
       "v60 | t6 awd": {
-        "cars": 747,
-        "overvaluation_kr": 6667.701695338687,
-        "error_margin_kr": 23011.057967359775,
-        "raw_bias_kr": 6667.701695338687,
-        "raw_mae_kr": 17995.89464967729
+        "cars": 748,
+        "overvaluation_kr": 7011.800782142663,
+        "error_margin_kr": 23968.681493831384,
+        "raw_bias_kr": 7011.800782142663,
+        "raw_mae_kr": 18128.121128925133
       },
       "v90 | t6 awd": {
-        "cars": 411,
-        "overvaluation_kr": 903.0220966662047,
-        "error_margin_kr": 31504.55752634945,
-        "raw_bias_kr": 903.0220966662047,
-        "raw_mae_kr": 19756.574086751236
+        "cars": 412,
+        "overvaluation_kr": 1322.864342875377,
+        "error_margin_kr": 30338.278975576894,
+        "raw_bias_kr": 1322.864342875377,
+        "raw_mae_kr": 19916.021079597176
       }
     },
     "evaluated_from": "2026-12-10 06:37:51+00:00",
-    "evaluated_until": "2026-12-26 17:01:38+00:00"
+    "evaluated_until": "2026-12-26 20:44:19+00:00"
   },
   "metrics_scope": "temporal_holdout_before_full_refit",
-  "test_rows": 1849
+  "test_rows": 1851
 }

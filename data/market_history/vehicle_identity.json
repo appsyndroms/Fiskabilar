@@ -21100,7 +21100,18 @@
     "fp:8dc3ca9d3b33b35f": "vehicle:00005262",
     "fp:47fb67d12e4bd0eb": "vehicle:00003974",
     "fp:641e5b110ca8242a": "vehicle:00005188",
-    "fp:aedae8a989757f43": "vehicle:00004896"
+    "fp:aedae8a989757f43": "vehicle:00004896",
+    "reg:TCW79F": "vehicle:00005263",
+    "source:bilweb:514748": "vehicle:00005263",
+    "url:https://bilweb.se/jamtlands-lan/volvo-v60-t6-awd-350hk-p-varmare-kamera-drag-navi-moms-2024-kombi-514748": "vehicle:00005263",
+    "fp:3ee30e25dc7b325b": "vehicle:00005263",
+    "fp:d680b4cbcb7b8766": "vehicle:00005236",
+    "reg:RAX04W": "vehicle:00005264",
+    "source:bilweb:514752": "vehicle:00005264",
+    "url:https://bilweb.se/sodermanlands-lan/volvo-v90-recharge-t6-awd-julkampanj-drag-360kam-navi-varmare-2024-kombi-514752": "vehicle:00005264",
+    "fp:5ad78ff86907791c": "vehicle:00005264",
+    "fp:d448b77bf3cd7353": "vehicle:00005250",
+    "fp:bedd3e419d72cefa": "vehicle:00003907"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -115891,6 +115902,42 @@
       "resolution": {
         "matchningstyp": "source_id",
         "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005263": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": "TCW79F",
+        "vin": null
+      },
+      "last_seen": "514748",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005264": {
+      "created": true,
+      "metadata": {
+        "modell": "v90",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": "RAX04W",
+        "vin": null
+      },
+      "last_seen": "514752",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
         "matched_existing": true,
         "konflikt": false
       }
