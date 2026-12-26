@@ -21089,7 +21089,18 @@
     "url:https://www.bytbil.com/kronobergs-lan/personbil-v90-t6-awd-ultra-bright-drag-glastak-1167-19442617": "vehicle:00001898",
     "fp:10e46b40d810ff39": "vehicle:00001898",
     "fp:16251b64f03c2a38": "vehicle:00005246",
-    "url:https://www.wayke.se/objekt/c0c5e187-cb4e-402b-8dab-2ba2d8e022cd": "vehicle:00005236"
+    "url:https://www.wayke.se/objekt/c0c5e187-cb4e-402b-8dab-2ba2d8e022cd": "vehicle:00005236",
+    "source:bytbil:19606984": "vehicle:00005261",
+    "url:https://www.bytbil.com/jamtlands-lan/personbil-v60-t6-awd-350hk-p-varmare-kamera-drag-navi-moms-9036-19606984": "vehicle:00005261",
+    "fp:6d504c1305f28a93": "vehicle:00005261",
+    "fp:71f2394d8955c1b1": "vehicle:00005245",
+    "fp:a78bc0ab8f8ed837": "vehicle:00004667",
+    "source:bytbil:19606931": "vehicle:00005262",
+    "url:https://www.bytbil.com/sodermanlands-lan/personbil-v90-recharge-t6-awd-julkampanj-drag-360kam-navi-varmare-7946-19606931": "vehicle:00005262",
+    "fp:8dc3ca9d3b33b35f": "vehicle:00005262",
+    "fp:47fb67d12e4bd0eb": "vehicle:00003974",
+    "fp:641e5b110ca8242a": "vehicle:00005188",
+    "fp:aedae8a989757f43": "vehicle:00004896"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -115840,6 +115851,42 @@
         "vin": null
       },
       "last_seen": "19453088",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005261": {
+      "created": true,
+      "metadata": {
+        "modell": "V60",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19606984",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005262": {
+      "created": true,
+      "metadata": {
+        "modell": "V90",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19606931",
       "identifier_strength": "source_id",
       "resolution": {
         "matchningstyp": "source_id",
