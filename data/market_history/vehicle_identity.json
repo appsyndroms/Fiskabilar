@@ -21112,7 +21112,13 @@
     "fp:5ad78ff86907791c": "vehicle:00005264",
     "fp:d448b77bf3cd7353": "vehicle:00005250",
     "fp:bedd3e419d72cefa": "vehicle:00003907",
-    "fp:151e0b64c52562f3": "vehicle:00003971"
+    "fp:151e0b64c52562f3": "vehicle:00003971",
+    "fp:5ea2c2acfa314526": "vehicle:00003183",
+    "url:https://bilweb.se/stockholms-lan/volvo-v60-t6-plus-dark-nordic-edition-360kamera-dragkrok-2026-kombi-511053": "vehicle:00005180",
+    "url:https://bilweb.se/sodermanlands-lan/volvo-v90-recharge-t6-awd-mellandagsrea-drag-360kam-navi-varmar-2024-kombi-514752": "vehicle:00005264",
+    "fp:642e963be53ca422": "vehicle:00005187",
+    "fp:de47b096e53aee8b": "vehicle:00005189",
+    "fp:eb1ec2a9e55fdc67": "vehicle:00005193"
   },
   "vehicles": {
     "vehicle:00000001": {
