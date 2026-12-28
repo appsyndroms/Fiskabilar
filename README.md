@@ -436,8 +436,10 @@ Checkout läser senaste `main` när jobbet startar. HTTP-fel som 403/429 och
 andra källfel stoppar insamlingen. GitHub kan fördröja schemalagda körningar;
 sommar-/vintertid följer `Europe/Stockholm`. Övriga workflows är manuella.
 
-Lokalt kan kvällskörningen fortfarande startas med
-`bash /Volumes/T9/Treage/Git/Fiskabilar/scripts/run_evening.sh`.
+Lokalt på intern disk startas kvällskörningen från Fiskabilars repo med
+`bash scripts/run_evening.sh` (eller från annan katalog med
+`bash /Users/ronnieengstrand/Git/Fiskabilar/scripts/run_evening.sh`). T9-kopian
+är endast backup och ska inte användas för drift.
 
 
 ### Waykes publika marknadsplatssökning
@@ -460,7 +462,6 @@ så att byte av internt fordons-ID inte skickar samma fynd igen. Historiken
 sparas efter lyckat utskick och följer med GitHub-körningarnas datacommit.
 Ny notis tillåts först vid ytterligare prissänkning enligt
 `MIN_PRISSANKNING_FOR_NY_NOTIS` (för närvarande 10 000 kr).
-
 
 ## Kalibrerade värderingar och fyndkrav
 
