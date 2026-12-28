@@ -21121,7 +21121,85 @@
     "fp:eb1ec2a9e55fdc67": "vehicle:00005193",
     "url:https://bilweb.se/ostergotlands-lan/volvo-v60-mellandagsrea-recharge-t6-awd-long-range-v-dack-in-2023-kombi-500752": "vehicle:00004868",
     "url:https://bilweb.se/ostergotlands-lan/bmw-530-e-mellandagsrea-xdrive-v-dack-skinn-drag-kamera-navi-2024-kombi-483367": "vehicle:00004453",
-    "url:https://bilweb.se/ostergotlands-lan/bmw-330-e-mellandagsrea-xdrive-v-dack-hud-drag-kamera-elstol-2024-kombi-493953": "vehicle:00001531"
+    "url:https://bilweb.se/ostergotlands-lan/bmw-330-e-mellandagsrea-xdrive-v-dack-hud-drag-kamera-elstol-2024-kombi-493953": "vehicle:00001531",
+    "fp:2b8499b979f8116f": "vehicle:00005062",
+    "url:https://www.wayke.se/objekt/8af6a78a-8bef-4ad0-a3ad-f3c0f7ffad4d": "vehicle:00005265",
+    "fp:6f0feeb9beb05a85": "vehicle:00005265",
+    "fp:58b47cf87c8d1242": "vehicle:00000432",
+    "source:bytbil:19607332": "vehicle:00005266",
+    "url:https://www.bytbil.com/vasterbottens-lan/personbil-v60-recharge-t6-awd-drag-kamera-pvarm-gps-s-v-hjul-moms-11482-19607332": "vehicle:00005266",
+    "fp:69453b75781d266f": "vehicle:00005266",
+    "fp:bbbd2f63a4ced35a": "vehicle:00005263",
+    "reg:ELW61K": "vehicle:00005267",
+    "source:bilweb:511978": "vehicle:00005267",
+    "url:https://bilweb.se/kronobergs-lan/volvo-v60-recharge-t6-awd-core-bright-drag-2024-kombi-511978": "vehicle:00005267",
+    "fp:e7ebe238ba0e8a39": "vehicle:00005267",
+    "fp:cd649f0307ceb4a4": "vehicle:00002351",
+    "fp:b55d5d68c895d8de": "vehicle:00002367",
+    "fp:79cbebf3fab88993": "vehicle:00004911",
+    "fp:0307753e7c707894": "vehicle:00004912",
+    "fp:5986314275ac99e8": "vehicle:00000864",
+    "reg:SWB49F": "vehicle:00005268",
+    "source:bilweb:515132": "vehicle:00005268",
+    "url:https://bilweb.se/vastmanlands-lan/volvo-v60-t6-plus-dark-nordic-edition-2026-kombi-515132": "vehicle:00005268",
+    "fp:6f21433f16ce0565": "vehicle:00005268",
+    "reg:GME57B": "vehicle:00005269",
+    "source:bilweb:515022": "vehicle:00005269",
+    "url:https://bilweb.se/stockholms-lan/volvo-v60-recharge-t6-awd-plus-nordic-edition-b-w-blis-pano-2026-kombi-515022": "vehicle:00005269",
+    "fp:0dce3af52814f132": "vehicle:00005269",
+    "fp:7d00703e9c59c158": "vehicle:00004952",
+    "fp:97828971dd0b40f3": "vehicle:00004730",
+    "fp:349f5db458f1fbca": "vehicle:00004384",
+    "url:https://www.wayke.se/objekt/bfa8a700-2c26-4395-92b1-da1e05aaba04": "vehicle:00005270",
+    "fp:6c200f66e267b8ee": "vehicle:00005270",
+    "fp:8e3788684ad14912": "vehicle:00003143",
+    "reg:PJA47N": "vehicle:00005271",
+    "source:bilweb:514964": "vehicle:00005271",
+    "url:https://bilweb.se/vastra-gotalands-lan/volvo-v90-recharge-t6-350hk-awd-drag-varmare-s-v-hjul-ingar-2024-kombi-514964": "vehicle:00005271",
+    "fp:88aa4397ab2ae627": "vehicle:00005271",
+    "reg:HNL95E": "vehicle:00005272",
+    "source:bilweb:514916": "vehicle:00005272",
+    "url:https://bilweb.se/stockholms-lan/volvo-v90-recharge-t6-core-edition-2024-kombi-514916": "vehicle:00005272",
+    "fp:72ad9ce325de1993": "vehicle:00005272",
+    "fp:1bc2a557e0498c37": "vehicle:00005247",
+    "fp:1cf7116616d2ceee": "vehicle:00005248",
+    "fp:a8be477bc8dfb40a": "vehicle:00005249",
+    "url:https://www.wayke.se/objekt/29e1c866-9cb0-4f45-ba92-d845d39e0f24": "vehicle:00005273",
+    "fp:6100fcdc837a5781": "vehicle:00005273",
+    "url:https://www.bytbil.com/dalarnas-lan/personbil-v90-t6-plus-dark-nordic-edt-1464-19397498": "vehicle:00001122",
+    "fp:e768a177baf3e8b8": "vehicle:00001122",
+    "fp:ef482eea17ec7f12": "vehicle:00000101",
+    "source:bytbil:19607300": "vehicle:00005274",
+    "url:https://www.bytbil.com/skane-lan/personbil-v90-t6-plus-bright-nordic-edt-1239-19607300": "vehicle:00005274",
+    "fp:d43a86c0c707903f": "vehicle:00005274",
+    "fp:7676402b718bc9df": "vehicle:00004932",
+    "fp:dd0c8c1ab219e28b": "vehicle:00005185",
+    "fp:ba3a2bb51d09021a": "vehicle:00004021",
+    "fp:e3a765348897e7ec": "vehicle:00004937",
+    "fp:b9a88af58a28aa14": "vehicle:00003990",
+    "fp:6c1f586022b4167a": "vehicle:00003714",
+    "fp:b5e9f99f371af346": "vehicle:00003162",
+    "fp:5137a0c9e428e5af": "vehicle:00003163",
+    "reg:SDH43N": "vehicle:00004886",
+    "source:bilweb:515115": "vehicle:00004886",
+    "url:https://bilweb.se/skane-lan/bmw-330-e-xdrive-touring-m-sport-active-edition-adpt-farth-drag-2026-kombi-515115": "vehicle:00004886",
+    "url:https://www.wayke.se/objekt/01a2bc1f-73fb-7cb0-b48d-7be7b07d1d27": "vehicle:00005275",
+    "fp:ed63b402bf178da7": "vehicle:00005275",
+    "url:https://www.wayke.se/objekt/01a2bbc9-45f4-72c5-91ec-58b50491bf2e": "vehicle:00005276",
+    "fp:856e4141c4c899eb": "vehicle:00005276",
+    "url:https://www.wayke.se/objekt/e7eab964-94a2-4507-9277-71ab6275f555": "vehicle:00005277",
+    "fp:62b435efac83f98c": "vehicle:00005277",
+    "url:https://www.wayke.se/objekt/e9d0856e-c975-4b53-8eca-dd51190271cc": "vehicle:00005278",
+    "fp:0e6904bd5bf2393c": "vehicle:00005278",
+    "fp:653e8896d7a60346": "vehicle:00005192",
+    "source:bytbil:19607415": "vehicle:00005279",
+    "url:https://www.bytbil.com/stockholms-lan/personbil-v60-recharge-t6-350hk-awd-core-edition-h-k-drag-100431-19607415": "vehicle:00005279",
+    "fp:a18f1673983f005a": "vehicle:00005279",
+    "source:bytbil:19608042": "vehicle:00005280",
+    "url:https://www.bytbil.com/stockholms-lan/personbil-v90-recharge-t6-awd-core-drag-kamera-nav-blis-11252-19608042": "vehicle:00005280",
+    "fp:39c67f91f7b6603f": "vehicle:00005280",
+    "url:https://www.bytbil.com/jonkopings-lan/personbil-v90-recharge-t6-awd-350hk-skinn-vhjul-drag-5589-19431639": "vehicle:00001689",
+    "fp:0892dc33715e7ec7": "vehicle:00001689"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -115948,6 +116026,294 @@
       "resolution": {
         "matchningstyp": "regnr",
         "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005265": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2023,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/8af6a78a-8bef-4ad0-a3ad-f3c0f7ffad4d",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005266": {
+      "created": true,
+      "metadata": {
+        "modell": "V60",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19607332",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005267": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": "ELW61K",
+        "vin": null
+      },
+      "last_seen": "511978",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005268": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": "SWB49F",
+        "vin": null
+      },
+      "last_seen": "515132",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005269": {
+      "created": true,
+      "metadata": {
+        "modell": "v60",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": "GME57B",
+        "vin": null
+      },
+      "last_seen": "515022",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005270": {
+      "created": true,
+      "metadata": {
+        "modell": "v90",
+        "variant": "T6 AWD",
+        "arsmodell": 2023,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/bfa8a700-2c26-4395-92b1-da1e05aaba04",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005271": {
+      "created": true,
+      "metadata": {
+        "modell": "v90",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": "PJA47N",
+        "vin": null
+      },
+      "last_seen": "514964",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005272": {
+      "created": true,
+      "metadata": {
+        "modell": "v90",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": "HNL95E",
+        "vin": null
+      },
+      "last_seen": "514916",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005273": {
+      "created": true,
+      "metadata": {
+        "modell": "v90",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/29e1c866-9cb0-4f45-ba92-d845d39e0f24",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005274": {
+      "created": true,
+      "metadata": {
+        "modell": "V90",
+        "variant": "T6 AWD",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19607300",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005275": {
+      "created": true,
+      "metadata": {
+        "modell": "330e-xdrive-touring",
+        "variant": "330e xDrive Touring",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/01a2bc1f-73fb-7cb0-b48d-7be7b07d1d27",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005276": {
+      "created": true,
+      "metadata": {
+        "modell": "330e-xdrive-touring",
+        "variant": "330e xDrive Touring",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/01a2bbc9-45f4-72c5-91ec-58b50491bf2e",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005277": {
+      "created": true,
+      "metadata": {
+        "modell": "330e-xdrive-touring",
+        "variant": "330e xDrive Touring",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/e7eab964-94a2-4507-9277-71ab6275f555",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005278": {
+      "created": true,
+      "metadata": {
+        "modell": "330e-xdrive-touring",
+        "variant": "330e xDrive Touring",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/e9d0856e-c975-4b53-8eca-dd51190271cc",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005279": {
+      "created": true,
+      "metadata": {
+        "modell": "V60",
+        "variant": "T6 AWD",
+        "arsmodell": 2023,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19607415",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005280": {
+      "created": true,
+      "metadata": {
+        "modell": "V90",
+        "variant": "T6 AWD",
+        "arsmodell": 2023,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "19608042",
+      "identifier_strength": "source_id",
+      "resolution": {
+        "matchningstyp": "source_id",
+        "identifier_strength": "source_id",
         "matched_existing": true,
         "konflikt": false
       }
