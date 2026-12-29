@@ -21253,7 +21253,8 @@
     "reg:XZB81D": "vehicle:00005292",
     "source:bilweb:515604": "vehicle:00005292",
     "url:https://bilweb.se/orebro-lan/volvo-v90-recharge-t6-awd-350hk-core-m-varm-kamera-blis-drag-moms-2023-kombi-515604": "vehicle:00005292",
-    "fp:3e00c660347a06d4": "vehicle:00005292"
+    "fp:3e00c660347a06d4": "vehicle:00005292",
+    "fp:0070f32a4324efce": "vehicle:00005272"
   },
   "vehicles": {
     "vehicle:00000001": {
