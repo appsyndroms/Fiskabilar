@@ -14,78 +14,78 @@
     "ObservationMonth"
   ],
   "metrics": {
-    "MAE": 24341.537938719848,
-    "RMSE": 69731.22330706878,
-    "R2": -0.41659733635122476,
-    "Bias": 8796.127656774148,
-    "MAPE": 5.817454082807298
+    "MAE": 23268.011224048678,
+    "RMSE": 65015.710140109804,
+    "R2": -0.24332450223983493,
+    "Bias": 4019.471289942656,
+    "MAPE": 5.547105189735111
   },
   "model_selection_policy": "fixed_strict_finding_model",
   "candidate_metrics": {
     "linear_regression": {
-      "MAE": 29876.04045549522,
-      "RMSE": 39920.07565073603,
-      "R2": 0.5357257856439057,
-      "Bias": -19280.770517112214,
-      "MAPE": 6.958591246195072
+      "MAE": 30413.512029442947,
+      "RMSE": 40222.602428658996,
+      "R2": 0.5241301344936813,
+      "Bias": -20553.293319340617,
+      "MAPE": 7.075332567128409
     },
     "random_forest": {
-      "MAE": 24341.537938719848,
-      "RMSE": 69731.22330706878,
-      "R2": -0.41659733635122476,
-      "Bias": 8796.127656774148,
-      "MAPE": 5.817454082807298
+      "MAE": 23268.011224048678,
+      "RMSE": 65015.710140109804,
+      "R2": -0.24332450223983493,
+      "Bias": 4019.471289942656,
+      "MAPE": 5.547105189735111
     }
   },
-  "trained_at": "2026-12-29T22:43:29.586596+00:00",
-  "observations": 9275,
-  "training_rows": 9275,
-  "validation_training_rows": 7344,
-  "training_latest": "2026-12-29 22:40:25+00:00",
+  "trained_at": "2026-12-30T20:28:03.475699+00:00",
+  "observations": 9320,
+  "training_rows": 9320,
+  "validation_training_rows": 7425,
+  "training_latest": "2026-12-30 20:23:54+00:00",
   "calibration": {
     "version": 1,
     "quantile": 0.9,
     "min_group_cars": 30,
     "global": {
-      "cars": 1485,
-      "overvaluation_kr": 10611.406333257388,
-      "error_margin_kr": 28887.082923235997,
-      "raw_bias_kr": 10611.406333257388,
-      "raw_mae_kr": 25836.61072908703
+      "cars": 1483,
+      "overvaluation_kr": 5368.284114657645,
+      "error_margin_kr": 30478.587853596346,
+      "raw_bias_kr": 5368.284114657645,
+      "raw_mae_kr": 24086.7456558925
     },
     "groups": {
       "330e xdrive touring | 330e xdrive touring": {
-        "cars": 194,
-        "overvaluation_kr": 20423.22585980253,
-        "error_margin_kr": 28698.750281070494,
-        "raw_bias_kr": 20423.22585980253,
-        "raw_mae_kr": 44687.67701534542
+        "cars": 193,
+        "overvaluation_kr": 12538.293948003371,
+        "error_margin_kr": 34197.95007580617,
+        "raw_bias_kr": 12538.293948003371,
+        "raw_mae_kr": 39157.88408548661
       },
       "530e xdrive touring | 530e xdrive touring": {
-        "cars": 44,
-        "overvaluation_kr": 6073.933865296648,
-        "error_margin_kr": 38564.12622398915,
-        "raw_bias_kr": 6073.933865296648,
-        "raw_mae_kr": 27113.26750305407
+        "cars": 43,
+        "overvaluation_kr": 0.0,
+        "error_margin_kr": 32514.438087301587,
+        "raw_bias_kr": -5950.711550471457,
+        "raw_mae_kr": 24210.518478136833
       },
       "v60 | t6 awd": {
-        "cars": 771,
-        "overvaluation_kr": 11727.90689600102,
-        "error_margin_kr": 26180.470376726124,
-        "raw_bias_kr": 11727.90689600102,
-        "raw_mae_kr": 21518.145565963106
+        "cars": 775,
+        "overvaluation_kr": 3558.8865387044666,
+        "error_margin_kr": 29181.167925581245,
+        "raw_bias_kr": 3558.8865387044666,
+        "raw_mae_kr": 19341.6251831966
       },
       "v90 | t6 awd": {
-        "cars": 429,
-        "overvaluation_kr": 5972.943392518233,
-        "error_margin_kr": 26123.330240418298,
-        "raw_bias_kr": 5972.943392518233,
-        "raw_mae_kr": 23917.62407401691
+        "cars": 428,
+        "overvaluation_kr": 7599.737375090219,
+        "error_margin_kr": 26403.332083243244,
+        "raw_bias_kr": 7599.737375090219,
+        "raw_mae_kr": 24797.068250824334
       }
     },
-    "evaluated_from": "2026-12-10 08:01:13+00:00",
-    "evaluated_until": "2026-12-29 22:40:25+00:00"
+    "evaluated_from": "2026-12-11 08:25:39+00:00",
+    "evaluated_until": "2026-12-30 20:23:54+00:00"
   },
   "metrics_scope": "temporal_holdout_before_full_refit",
-  "test_rows": 1931
+  "test_rows": 1895
 }
