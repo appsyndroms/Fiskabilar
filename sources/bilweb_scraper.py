@@ -15,6 +15,7 @@ Här ligger:
 import json
 import re
 import time
+from urllib.parse import urlsplit
 
 from concurrent.futures import (
     ThreadPoolExecutor,
@@ -539,7 +540,39 @@ def _redirect_ser_ut_som_annan_sida(
     if not ursprungligt_id:
         return False
 
-    return ursprungligt_id not in slutlig_url
+    original = urlsplit(ursprunglig_url)
+    final = urlsplit(slutlig_url)
+    return (
+        str(original.hostname).removeprefix("www.") != str(final.hostname).removeprefix("www.")
+        or _annons_id_fran_url(final.path) != ursprungligt_id
+    )
+
+
+def _ar_borttagen_annons(url: str, response, soup) -> bool:
+    """Bilweb flyttar utgångna annonser permanent till modellens söksida."""
+    if len(response.history) != 1 or response.history[0].status_code != 301:
+        return False
+    original = urlsplit(url)
+    final = urlsplit(response.url)
+    if (original.hostname not in ("bilweb.se", "www.bilweb.se")
+            or final.hostname not in ("bilweb.se", "www.bilweb.se") or final.scheme != "https"
+            or final.query or final.fragment):
+        return False
+    parts = final.path.strip("/").split("/")
+    if len(parts) != 3 or parts[0] != "sok":
+        return False
+    _, make, model = parts
+    slug = original.path.rsplit("/", 1)[-1]
+    ad_id = _annons_id_fran_url(original.path)
+    if not ad_id or not slug.startswith(f"{make}-{model}-"):
+        return False
+    heading = soup.find("h1")
+    if heading is None or heading.get_text(" ", strip=True).casefold() != f"{make} {model}".casefold():
+        return False
+    return not any(
+        _annons_id_fran_url(urlsplit(link["href"]).path) == ad_id
+        for link in soup.find_all("a", href=True)
+    )
 
 
 def _saljare_fran_detaljsida(soup, json_ld):
@@ -609,15 +642,18 @@ def hamta_pris_mil_fran_detaljsida(
                 continue
             raise SourceFetchError(f"Bilweb detaljsida {url}: {exc}") from exc
 
-    if _redirect_ser_ut_som_annan_sida(url, resp.url):
-        raise SourceFetchError(f"Bilweb detaljsida bytte annons: {url} -> {resp.url}")
-
     html = resp.text
 
     soup = BeautifulSoup(
         html,
         "html.parser",
     )
+
+    if _redirect_ser_ut_som_annan_sida(url, resp.url):
+        if _ar_borttagen_annons(url, resp, soup):
+            info(f"[bilweb] Borttagen annons hoppas över: {url} -> {resp.url}")
+            return None
+        raise SourceFetchError(f"Bilweb detaljsida bytte annons: {url} -> {resp.url}")
 
     text = soup.get_text(
         separator="\n",
