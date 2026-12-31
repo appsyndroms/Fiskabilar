@@ -21503,7 +21503,11 @@
     "url:https://bilweb.se/vastra-gotalands-lan/bmw-530-e-xdrive-touring-292hk-m-sport-drag-2024-kombi-503694": "vehicle:00004973",
     "url:https://www.wayke.se/objekt/01a2cbe7-ccfe-72f4-98f6-dca2dd09481f": "vehicle:00005341",
     "fp:1f7b6a908723d3e5": "vehicle:00005341",
-    "fp:530d31115cbacd4b": "vehicle:00003473"
+    "fp:530d31115cbacd4b": "vehicle:00003473",
+    "reg:LUF76H": "vehicle:00005342",
+    "source:bilweb:517908": "vehicle:00005342",
+    "url:https://bilweb.se/norrbottens-lan/bmw-330-e-xdrive-touring-m-sport-pro-drag-2026-kombi-517908": "vehicle:00005342",
+    "fp:87e25919d3b22623": "vehicle:00005342"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -117719,6 +117723,24 @@
       "resolution": {
         "matchningstyp": "url",
         "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005342": {
+      "created": true,
+      "metadata": {
+        "modell": "330e-xdrive-touring",
+        "variant": "330e xDrive Touring",
+        "arsmodell": 2026,
+        "regnr": "LUF76H",
+        "vin": null
+      },
+      "last_seen": "517908",
+      "identifier_strength": "regnr",
+      "resolution": {
+        "matchningstyp": "regnr",
+        "identifier_strength": "regnr",
         "matched_existing": true,
         "konflikt": false
       }
