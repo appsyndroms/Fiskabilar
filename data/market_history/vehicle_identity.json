@@ -21487,7 +21487,11 @@
     "url:https://www.bytbil.com/skane-lan/personbil-330e-xdrive-sedan-m-sport-18-hifi-drag-rattvarme-2229-19604485": "vehicle:00005339",
     "fp:26bc9f654178b901": "vehicle:00005339",
     "url:https://www.bytbil.com/vastra-gotalands-lan/personbil-330e-xdrive-touring-m-sport-pro-pano-drag-sespec-292hk-7816-19587317": "vehicle:00004896",
-    "url:https://www.wayke.se/objekt/d2205456-21d2-414d-a2a1-d7bd0e6a0684": "vehicle:00004423"
+    "url:https://www.wayke.se/objekt/d2205456-21d2-414d-a2a1-d7bd0e6a0684": "vehicle:00004423",
+    "fp:fe90c42dcfb8a88a": "vehicle:00004871",
+    "fp:414327a80ea3d31f": "vehicle:00004877",
+    "url:https://www.wayke.se/objekt/0107c32b-5ef2-5083-b3e3-a79986251e0d": "vehicle:00005340",
+    "fp:2137e023ff81a493": "vehicle:00005340"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -117667,6 +117671,24 @@
       "resolution": {
         "matchningstyp": "source_id",
         "identifier_strength": "source_id",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005340": {
+      "created": true,
+      "metadata": {
+        "modell": "v90",
+        "variant": "T6 AWD",
+        "arsmodell": 2024,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/0107c32b-5ef2-5083-b3e3-a79986251e0d",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
         "matched_existing": true,
         "konflikt": false
       }
