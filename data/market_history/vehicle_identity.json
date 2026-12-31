@@ -21491,7 +21491,19 @@
     "fp:fe90c42dcfb8a88a": "vehicle:00004871",
     "fp:414327a80ea3d31f": "vehicle:00004877",
     "url:https://www.wayke.se/objekt/0107c32b-5ef2-5083-b3e3-a79986251e0d": "vehicle:00005340",
-    "fp:2137e023ff81a493": "vehicle:00005340"
+    "fp:2137e023ff81a493": "vehicle:00005340",
+    "fp:384d048e700e6031": "vehicle:00004566",
+    "fp:720d0bff9742c029": "vehicle:00004569",
+    "fp:de7e78ca5aa33671": "vehicle:00003731",
+    "fp:2bf2fa3a4794846f": "vehicle:00005092",
+    "fp:b57af847831ede9e": "vehicle:00004613",
+    "fp:7c414c7078a8aa4e": "vehicle:00005305",
+    "fp:1155cb1193b490db": "vehicle:00004645",
+    "fp:1b4e69ee21f20a4e": "vehicle:00004581",
+    "url:https://bilweb.se/vastra-gotalands-lan/bmw-530-e-xdrive-touring-292hk-m-sport-drag-2024-kombi-503694": "vehicle:00004973",
+    "url:https://www.wayke.se/objekt/01a2cbe7-ccfe-72f4-98f6-dca2dd09481f": "vehicle:00005341",
+    "fp:1f7b6a908723d3e5": "vehicle:00005341",
+    "fp:530d31115cbacd4b": "vehicle:00003473"
   },
   "vehicles": {
     "vehicle:00000001": {
@@ -117685,6 +117697,24 @@
         "vin": null
       },
       "last_seen": "https://www.wayke.se/objekt/0107c32b-5ef2-5083-b3e3-a79986251e0d",
+      "identifier_strength": "url",
+      "resolution": {
+        "matchningstyp": "url",
+        "identifier_strength": "url",
+        "matched_existing": true,
+        "konflikt": false
+      }
+    },
+    "vehicle:00005341": {
+      "created": true,
+      "metadata": {
+        "modell": "330e-xdrive-touring",
+        "variant": "330e xDrive Touring",
+        "arsmodell": 2026,
+        "regnr": null,
+        "vin": null
+      },
+      "last_seen": "https://www.wayke.se/objekt/01a2cbe7-ccfe-72f4-98f6-dca2dd09481f",
       "identifier_strength": "url",
       "resolution": {
         "matchningstyp": "url",
