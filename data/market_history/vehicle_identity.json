@@ -21508,7 +21508,9 @@
     "source:bilweb:517908": "vehicle:00005342",
     "url:https://bilweb.se/norrbottens-lan/bmw-330-e-xdrive-touring-m-sport-pro-drag-2026-kombi-517908": "vehicle:00005342",
     "fp:87e25919d3b22623": "vehicle:00005342",
-    "fp:59385c1e7f854c9b": "vehicle:00003671"
+    "fp:59385c1e7f854c9b": "vehicle:00003671",
+    "fp:398ffe2e4f966ed5": "vehicle:00002557",
+    "fp:f6217065c182e045": "vehicle:00005317"
   },
   "vehicles": {
     "vehicle:00000001": {
