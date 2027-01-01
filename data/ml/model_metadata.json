@@ -14,77 +14,77 @@
     "ObservationMonth"
   ],
   "metrics": {
-    "MAE": 22014.421790414748,
-    "RMSE": 43851.65320754857,
-    "R2": 0.43525364575648984,
-    "Bias": 3000.0952664589954,
-    "MAPE": 5.264176664140492
+    "MAE": 22119.94633639157,
+    "RMSE": 44251.01934664079,
+    "R2": 0.4249202796475231,
+    "Bias": 3136.714594606321,
+    "MAPE": 5.296339617366379
   },
   "model_selection_policy": "fixed_strict_finding_model",
   "candidate_metrics": {
     "linear_regression": {
-      "MAE": 30949.691113601482,
-      "RMSE": 40752.436265830795,
-      "R2": 0.5122596922950895,
-      "Bias": -21274.900140139147,
-      "MAPE": 7.194811745944111
+      "MAE": 50914.07524998669,
+      "RMSE": 64234.63355914457,
+      "R2": -0.2117694409432267,
+      "Bias": -43541.474608960016,
+      "MAPE": 11.875039168501038
     },
     "random_forest": {
-      "MAE": 22014.421790414748,
-      "RMSE": 43851.65320754857,
-      "R2": 0.43525364575648984,
-      "Bias": 3000.0952664589954,
-      "MAPE": 5.264176664140492
+      "MAE": 22119.94633639157,
+      "RMSE": 44251.01934664079,
+      "R2": 0.4249202796475231,
+      "Bias": 3136.714594606321,
+      "MAPE": 5.296339617366379
     }
   },
-  "trained_at": "2026-12-31T22:39:18.830059+00:00",
+  "trained_at": "2027-01-01T01:41:27.753000+00:00",
   "observations": 9334,
   "training_rows": 9334,
   "validation_training_rows": 7425,
-  "training_latest": "2026-12-31 22:34:18+00:00",
+  "training_latest": "2027-01-01 01:36:07+00:00",
   "calibration": {
     "version": 1,
     "quantile": 0.9,
     "min_group_cars": 30,
     "global": {
       "cars": 1486,
-      "overvaluation_kr": 3964.2902076297364,
-      "error_margin_kr": 31354.550652759815,
-      "raw_bias_kr": 3964.2902076297364,
-      "raw_mae_kr": 22515.58572328286
+      "overvaluation_kr": 4155.761977349404,
+      "error_margin_kr": 31394.748685529517,
+      "raw_bias_kr": 4155.761977349404,
+      "raw_mae_kr": 22636.148233469386
     },
     "groups": {
       "330e xdrive touring | 330e xdrive touring": {
         "cars": 195,
-        "overvaluation_kr": 6340.261243536901,
-        "error_margin_kr": 37457.57894693925,
-        "raw_bias_kr": 6340.261243536901,
-        "raw_mae_kr": 33199.81070156981
+        "overvaluation_kr": 6593.814655693711,
+        "error_margin_kr": 34951.36147525909,
+        "raw_bias_kr": 6593.814655693711,
+        "raw_mae_kr": 33749.5077349087
       },
       "530e xdrive touring | 530e xdrive touring": {
         "cars": 43,
         "overvaluation_kr": 0.0,
-        "error_margin_kr": 31579.30736507938,
-        "raw_bias_kr": -6058.002170081239,
-        "raw_mae_kr": 23973.293685400546
+        "error_margin_kr": 34211.50738095225,
+        "raw_bias_kr": -5829.172431918929,
+        "raw_mae_kr": 24335.089994840415
       },
       "v60 | t6 awd": {
         "cars": 775,
-        "overvaluation_kr": 3625.0258221603312,
-        "error_margin_kr": 29281.489673871303,
-        "raw_bias_kr": 3625.0258221603312,
-        "raw_mae_kr": 19078.004609410073
+        "overvaluation_kr": 3712.8823402113935,
+        "error_margin_kr": 29148.805732299603,
+        "raw_bias_kr": 3712.8823402113935,
+        "raw_mae_kr": 18967.334910929425
       },
       "v90 | t6 awd": {
         "cars": 429,
-        "overvaluation_kr": 5346.197254881714,
-        "error_margin_kr": 29460.222677658137,
-        "raw_bias_kr": 5346.197254881714,
-        "raw_mae_kr": 22485.045417397225
+        "overvaluation_kr": 5780.917241409301,
+        "error_margin_kr": 29676.156496686046,
+        "raw_bias_kr": 5780.917241409301,
+        "raw_mae_kr": 22794.225782692887
       }
     },
     "evaluated_from": "2026-12-11 08:25:39+00:00",
-    "evaluated_until": "2026-12-31 22:34:18+00:00"
+    "evaluated_until": "2027-01-01 01:36:07+00:00"
   },
   "metrics_scope": "temporal_holdout_before_full_refit",
   "test_rows": 1909
